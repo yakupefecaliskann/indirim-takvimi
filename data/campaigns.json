@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T14:55:50.420Z",
+  "generatedAt": "2026-11-28T23:14:58.534Z",
   "campaigns": [],
   "codes": [
     {
@@ -510,17 +510,6 @@
       "sourceUrl": "https://www.picodi.com/tr/pullandbear"
     },
     {
-      "id": "picodi-pullandbear-172877",
-      "brand": "pullandbear",
-      "title": "Pull and Bear Uygulama İndirimi",
-      "description": "Pull and Bear uygulamasını hemen indir! Tüm avantajlara tek bir yerden ulaş",
-      "code": null,
-      "requiresCode": false,
-      "expiresAt": null,
-      "lastSeenAt": "2026-11-28",
-      "sourceUrl": "https://www.picodi.com/tr/pullandbear"
-    },
-    {
       "id": "picodi-pullandbear-197497",
       "brand": "pullandbear",
       "title": "Pull and Bear’ta %40’a varan indirim",
@@ -528,6 +517,17 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": "2026-11-29",
+      "lastSeenAt": "2026-11-28",
+      "sourceUrl": "https://www.picodi.com/tr/pullandbear"
+    },
+    {
+      "id": "picodi-pullandbear-172877",
+      "brand": "pullandbear",
+      "title": "Pull and Bear Uygulama İndirimi",
+      "description": "Pull and Bear uygulamasını hemen indir! Tüm avantajlara tek bir yerden ulaş",
+      "code": null,
+      "requiresCode": false,
+      "expiresAt": null,
       "lastSeenAt": "2026-11-28",
       "sourceUrl": "https://www.picodi.com/tr/pullandbear"
     },
@@ -624,17 +624,6 @@
       "brand": "stradivarius",
       "title": "Stradivarius sitesinde Black Friday öncesi indirimler",
       "description": "Kim düşük fiyatları sevmez? Stradivarius Black Friday için sürprizler hazırlıyor – takipte kal!",
-      "code": null,
-      "requiresCode": false,
-      "expiresAt": "2026-11-29",
-      "lastSeenAt": "2026-11-28",
-      "sourceUrl": "https://www.picodi.com/tr/stradivarius"
-    },
-    {
-      "id": "picodi-stradivarius-197493",
-      "brand": "stradivarius",
-      "title": "Stradivarius'ta seçili kadın giyim, ayakkabı ve aksesuarlarda %30 indirim",
-      "description": "Black Friday'e özel kadın giyim ürünlerinde %30 indirim Seçili kadın giyim ürünleri, ayakkabılar ve aksesuarlar.",
       "code": null,
       "requiresCode": false,
       "expiresAt": "2026-11-29",
