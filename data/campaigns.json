@@ -1,19 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T14:54:33.853Z",
+  "generatedAt": "2026-11-29T23:37:46.432Z",
   "campaigns": [],
   "codes": [
-    {
-      "id": "picodi-gratis-196888",
-      "brand": "gratis",
-      "title": "Black Friday 2026: Gratis sitesinde kampanyalar kapıda",
-      "description": "Daha az ödemeye ne dersin? Gratis sitesinde Black Friday'e az kaldı.",
-      "code": null,
-      "requiresCode": false,
-      "expiresAt": "2026-11-29",
-      "lastSeenAt": "2026-11-29",
-      "sourceUrl": "https://www.picodi.com/tr/gratis"
-    },
     {
       "id": "picodi-gratis-175417",
       "brand": "gratis",
@@ -92,17 +81,6 @@
       "sourceUrl": "https://www.picodi.com/tr/gratis"
     },
     {
-      "id": "picodi-watsons-197111",
-      "brand": "watsons",
-      "title": "Watsons sitesinde Black Friday yaklaşıyor",
-      "description": "Yüksek fiyatları unut! Watsons sitesinde Black Friday değerli fırsatlar getiriyor.",
-      "code": null,
-      "requiresCode": false,
-      "expiresAt": "2026-11-29",
-      "lastSeenAt": "2026-11-29",
-      "sourceUrl": "https://www.picodi.com/tr/watsons"
-    },
-    {
       "id": "picodi-watsons-155999",
       "brand": "watsons",
       "title": "Watsons Mağazasında Kasım Büyük Month İndirimleri",
@@ -176,17 +154,6 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-11-29",
-      "sourceUrl": "https://www.picodi.com/tr/sephora"
-    },
-    {
-      "id": "picodi-sephora-197038",
-      "brand": "sephora",
-      "title": "Black Friday 2026 indirimleri Sephora sitesinde",
-      "description": "Zaman kaybetme: Sephora sitesine gir ve Black Friday için neler hazırlandığını gör.",
-      "code": null,
-      "requiresCode": false,
-      "expiresAt": "2026-11-29",
       "lastSeenAt": "2026-11-29",
       "sourceUrl": "https://www.picodi.com/tr/sephora"
     },
@@ -279,17 +246,6 @@
       "sourceUrl": "https://www.picodi.com/tr/rossmann"
     },
     {
-      "id": "picodi-rossmann-197027",
-      "brand": "rossmann",
-      "title": "rosmann sitesinde efsane Black Friday kampanyaları",
-      "description": "Black Friday ile tam fiyatlara elveda! rosmann sitesinde fiyatların düşüp düşmediğini kontrol et.",
-      "code": null,
-      "requiresCode": false,
-      "expiresAt": "2026-11-29",
-      "lastSeenAt": "2026-11-29",
-      "sourceUrl": "https://www.picodi.com/tr/rossmann"
-    },
-    {
       "id": "picodi-rossmann-155141",
       "brand": "rossmann",
       "title": "Rossmann İle Kişisel Bakım",
@@ -356,17 +312,6 @@
       "sourceUrl": "https://www.picodi.com/tr/rossmann"
     },
     {
-      "id": "picodi-zara-197122",
-      "brand": "zara",
-      "title": "Black Friday 2026: zara sitesinde promosyonlar yakında",
-      "description": "Black Friday için zara sitesinde neler hazırlandığını ilk sen mi öğrenmek istiyorsun? Siteye gir.",
-      "code": null,
-      "requiresCode": false,
-      "expiresAt": "2026-11-29",
-      "lastSeenAt": "2026-11-29",
-      "sourceUrl": "https://www.picodi.com/tr/zara"
-    },
-    {
       "id": "picodi-zara-169459",
       "brand": "zara",
       "title": "zara Erkek Pantolonlar",
@@ -422,10 +367,10 @@
       "sourceUrl": "https://www.picodi.com/tr/zara"
     },
     {
-      "id": "picodi-zara-158230",
+      "id": "picodi-zara-148347",
       "brand": "zara",
-      "title": "Zara Kadın İç Giyim",
-      "description": "280₺'den başlayan fiyatlarla!",
+      "title": "Zara Ücretsiz Kargo Kampanyası",
+      "description": "İndirimsiz ürünlerde 999₺ ve üzerine ücretsiz kargo!",
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
@@ -433,10 +378,10 @@
       "sourceUrl": "https://www.picodi.com/tr/zara"
     },
     {
-      "id": "picodi-zara-148347",
+      "id": "picodi-zara-158230",
       "brand": "zara",
-      "title": "Zara Ücretsiz Kargo Kampanyası",
-      "description": "İndirimsiz ürünlerde 999₺ ve üzerine ücretsiz kargo!",
+      "title": "Zara Kadın İç Giyim",
+      "description": "280₺'den başlayan fiyatlarla!",
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
@@ -453,17 +398,6 @@
       "expiresAt": null,
       "lastSeenAt": "2026-11-29",
       "sourceUrl": "https://www.picodi.com/tr/zara"
-    },
-    {
-      "id": "picodi-bershka-196793",
-      "brand": "bershka",
-      "title": "Bershka sitesinde süper Black Friday kampanyaları",
-      "description": "Parayı sadece değdiğinde harca! Bershka sitesinde Black Friday ideal bir an.",
-      "code": null,
-      "requiresCode": false,
-      "expiresAt": "2026-11-29",
-      "lastSeenAt": "2026-11-29",
-      "sourceUrl": "https://www.picodi.com/tr/bershka"
     },
     {
       "id": "picodi-bershka-156023",
@@ -521,17 +455,6 @@
       "sourceUrl": "https://www.picodi.com/tr/pullandbear"
     },
     {
-      "id": "picodi-pullandbear-197497",
-      "brand": "pullandbear",
-      "title": "Pull and Bear’ta %40’a varan indirim",
-      "description": "PULL&FRIDAY %40’A VARAN INDIRIM",
-      "code": null,
-      "requiresCode": false,
-      "expiresAt": "2026-11-29",
-      "lastSeenAt": "2026-11-29",
-      "sourceUrl": "https://www.picodi.com/tr/pullandbear"
-    },
-    {
       "id": "picodi-pullandbear-172877",
       "brand": "pullandbear",
       "title": "Pull and Bear Uygulama İndirimi",
@@ -550,17 +473,6 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-11-29",
-      "sourceUrl": "https://www.picodi.com/tr/pullandbear"
-    },
-    {
-      "id": "picodi-pullandbear-197015",
-      "brand": "pullandbear",
-      "title": "Pull and Bear sitesinde çılgın Black Friday indirimleri",
-      "description": "Pull and Bear sitesinde görüşmek üzere! Black Friday'e az kaldı.",
-      "code": null,
-      "requiresCode": false,
-      "expiresAt": "2026-11-29",
       "lastSeenAt": "2026-11-29",
       "sourceUrl": "https://www.picodi.com/tr/pullandbear"
     },
@@ -627,17 +539,6 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": "2026-11-30",
-      "lastSeenAt": "2026-11-29",
-      "sourceUrl": "https://www.picodi.com/tr/stradivarius"
-    },
-    {
-      "id": "picodi-stradivarius-197059",
-      "brand": "stradivarius",
-      "title": "Stradivarius sitesinde Black Friday öncesi indirimler",
-      "description": "Kim düşük fiyatları sevmez? Stradivarius Black Friday için sürprizler hazırlıyor – takipte kal!",
-      "code": null,
-      "requiresCode": false,
-      "expiresAt": "2026-11-29",
       "lastSeenAt": "2026-11-29",
       "sourceUrl": "https://www.picodi.com/tr/stradivarius"
     },
@@ -715,17 +616,6 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-11-29",
-      "sourceUrl": "https://www.picodi.com/tr/oysho"
-    },
-    {
-      "id": "picodi-oysho-196994",
-      "brand": "oysho",
-      "title": "oysho sitesinde özel Black Friday 2026 indirimleri",
-      "description": "Parayı sadece değdiğinde harca! oysho sitesinde Black Friday ideal bir an.",
-      "code": null,
-      "requiresCode": false,
-      "expiresAt": "2026-11-29",
       "lastSeenAt": "2026-11-29",
       "sourceUrl": "https://www.picodi.com/tr/oysho"
     },
