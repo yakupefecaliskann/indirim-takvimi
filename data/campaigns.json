@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T05:09:14.101Z",
+  "generatedAt": "2026-11-29T14:54:33.853Z",
   "campaigns": [],
   "codes": [
     {
@@ -389,6 +389,17 @@
       "sourceUrl": "https://www.picodi.com/tr/zara"
     },
     {
+      "id": "picodi-zara-197529",
+      "brand": "zara",
+      "title": "Sepette %15 İndirim | zara indirim kodu",
+      "description": "Sepette %15 ek indirim kazanmanızı sağlayacak indirim kodu ile seçili sezon modellerinde avantajlı alışveriş yapın! Bu fırsatı kaçırmayın!",
+      "code": null,
+      "requiresCode": true,
+      "expiresAt": "2026-12-06",
+      "lastSeenAt": "2026-11-29",
+      "sourceUrl": "https://www.picodi.com/tr/zara"
+    },
+    {
       "id": "picodi-zara-155547",
       "brand": "zara",
       "title": "zara Kadın Elbiseler",
@@ -598,10 +609,10 @@
       "sourceUrl": "https://www.picodi.com/tr/pullandbear"
     },
     {
-      "id": "picodi-stradivarius-190356",
+      "id": "picodi-stradivarius-194353",
       "brand": "stradivarius",
-      "title": "Stradivarius'ta Seçili Ürünlerde %15 İndirim",
-      "description": "Stradivarius'ta şık giyim ve aksesuarlar için %15'e varan indirim fırsatını kaçırmayın. Alışverişinizde tasarruf yaparken stilinizi de yansıtın.",
+      "title": "Fırsatı kaçırma! Stradivarius uygulamasında %40’a varan indirim!",
+      "description": "Fırsatların tadını çıkarın! Stradivarius'ta %40'a varan indirimlerle alışverişinizi daha uygun hale getirin.",
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
@@ -686,10 +697,10 @@
       "sourceUrl": "https://www.picodi.com/tr/stradivarius"
     },
     {
-      "id": "picodi-stradivarius-194353",
+      "id": "picodi-stradivarius-190356",
       "brand": "stradivarius",
-      "title": "Fırsatı kaçırma! Stradivarius uygulamasında %40’a varan indirim!",
-      "description": "Fırsatların tadını çıkarın! Stradivarius'ta %40'a varan indirimlerle alışverişinizi daha uygun hale getirin.",
+      "title": "Stradivarius'ta Seçili Ürünlerde %15 İndirim",
+      "description": "Stradivarius'ta şık giyim ve aksesuarlar için %15'e varan indirim fırsatını kaçırmayın. Alışverişinizde tasarruf yaparken stilinizi de yansıtın.",
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
