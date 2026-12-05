@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-05T00:31:14.999Z",
+  "generatedAt": "2026-12-05T15:03:41.578Z",
   "campaigns": [],
   "codes": [
     {
@@ -202,9 +202,9 @@
       "sourceUrl": "https://www.picodi.com/tr/sephora"
     },
     {
-      "id": "picodi-sephora-155545",
+      "id": "picodi-sephora-155546",
       "brand": "sephora",
-      "title": "Sephora Saç Kremleri",
+      "title": "Sephora Şampuanlar",
       "description": "189₺'den başlayan fiyatlarla!",
       "code": null,
       "requiresCode": false,
@@ -213,9 +213,9 @@
       "sourceUrl": "https://www.picodi.com/tr/sephora"
     },
     {
-      "id": "picodi-sephora-155546",
+      "id": "picodi-sephora-155545",
       "brand": "sephora",
-      "title": "Sephora Şampuanlar",
+      "title": "Sephora Saç Kremleri",
       "description": "189₺'den başlayan fiyatlarla!",
       "code": null,
       "requiresCode": false,
