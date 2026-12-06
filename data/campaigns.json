@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T05:26:46.249Z",
+  "generatedAt": "2026-12-06T15:04:19.287Z",
   "campaigns": [],
   "codes": [
     {
@@ -301,17 +301,6 @@
       "sourceUrl": "https://www.picodi.com/tr/rossmann"
     },
     {
-      "id": "picodi-zara-197529",
-      "brand": "zara",
-      "title": "Sepette %15 İndirim | zara indirim kodu",
-      "description": "Sepette %15 ek indirim kazanmanızı sağlayacak indirim kodu ile seçili sezon modellerinde avantajlı alışveriş yapın! Bu fırsatı kaçırmayın!",
-      "code": null,
-      "requiresCode": true,
-      "expiresAt": "2026-12-06",
-      "lastSeenAt": "2026-12-06",
-      "sourceUrl": "https://www.picodi.com/tr/zara"
-    },
-    {
       "id": "picodi-zara-156021",
       "brand": "zara",
       "title": "Aralık Fırsatlarını Keşfet",
@@ -444,10 +433,10 @@
       "sourceUrl": "https://www.picodi.com/tr/pullandbear"
     },
     {
-      "id": "picodi-pullandbear-172877",
+      "id": "picodi-pullandbear-187813",
       "brand": "pullandbear",
-      "title": "Pull and Bear Uygulama İndirimi",
-      "description": "Pull and Bear uygulamasını hemen indir! Tüm avantajlara tek bir yerden ulaş",
+      "title": "10% Pull and Bear İndirim Kampanyası",
+      "description": "Pull and Bear kadın ürünlerinde 2 üründe %5, 3 üründe %10 indirim ile kombinini oluştur!",
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
@@ -455,10 +444,10 @@
       "sourceUrl": "https://www.picodi.com/tr/pullandbear"
     },
     {
-      "id": "picodi-pullandbear-187813",
+      "id": "picodi-pullandbear-155803",
       "brand": "pullandbear",
-      "title": "10% Pull and Bear İndirim Kampanyası",
-      "description": "Pull and Bear kadın ürünlerinde 2 üründe %5, 3 üründe %10 indirim ile kombinini oluştur!",
+      "title": "Aralık Kampanyası | Bugün Tasarrufun Keydini Çıkar!",
+      "description": "İndirim mi lazım? Bu mega kampanyalara bir göz at!",
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
@@ -488,10 +477,10 @@
       "sourceUrl": "https://www.picodi.com/tr/pullandbear"
     },
     {
-      "id": "picodi-pullandbear-155803",
+      "id": "picodi-pullandbear-172877",
       "brand": "pullandbear",
-      "title": "Aralık Kampanyası | Bugün Tasarrufun Keydini Çıkar!",
-      "description": "İndirim mi lazım? Bu mega kampanyalara bir göz at!",
+      "title": "Pull and Bear Uygulama İndirimi",
+      "description": "Pull and Bear uygulamasını hemen indir! Tüm avantajlara tek bir yerden ulaş",
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
@@ -503,6 +492,17 @@
       "brand": "stradivarius",
       "title": "Fırsatı kaçırma! Stradivarius uygulamasında %40’a varan indirim!",
       "description": "Fırsatların tadını çıkarın! Stradivarius'ta %40'a varan indirimlerle alışverişinizi daha uygun hale getirin.",
+      "code": null,
+      "requiresCode": false,
+      "expiresAt": null,
+      "lastSeenAt": "2026-12-06",
+      "sourceUrl": "https://www.picodi.com/tr/stradivarius"
+    },
+    {
+      "id": "picodi-stradivarius-190356",
+      "brand": "stradivarius",
+      "title": "Stradivarius'ta Seçili Ürünlerde %15 İndirim",
+      "description": "Stradivarius'ta şık giyim ve aksesuarlar için %15'e varan indirim fırsatını kaçırmayın. Alışverişinizde tasarruf yaparken stilinizi de yansıtın.",
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
@@ -547,17 +547,6 @@
       "brand": "stradivarius",
       "title": "2599 TL ve üzeri alışverişlerde Stradivarius’ta kargo bedava",
       "description": "2599₺ ve üzeri siparişlerde kargo ücreti alınmıyor, bu fırsatı kaçırmayın! Ücretsiz kargo avantajıyla alışverişinizi daha da cazip hale getirin.",
-      "code": null,
-      "requiresCode": false,
-      "expiresAt": null,
-      "lastSeenAt": "2026-12-06",
-      "sourceUrl": "https://www.picodi.com/tr/stradivarius"
-    },
-    {
-      "id": "picodi-stradivarius-190356",
-      "brand": "stradivarius",
-      "title": "Stradivarius'ta Seçili Ürünlerde %15 İndirim",
-      "description": "Stradivarius'ta şık giyim ve aksesuarlar için %15'e varan indirim fırsatını kaçırmayın. Alışverişinizde tasarruf yaparken stilinizi de yansıtın.",
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
