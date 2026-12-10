@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T02:11:18.418Z",
+  "generatedAt": "2026-12-10T21:50:47.222Z",
   "campaigns": [],
   "codes": [
     {
@@ -37,17 +37,6 @@
       "sourceUrl": "https://www.picodi.com/tr/gratis"
     },
     {
-      "id": "picodi-gratis-157440",
-      "brand": "gratis",
-      "title": "Gratis Erkek Parfümler",
-      "description": "131,50₺'den başlayan fiyatlarla!",
-      "code": null,
-      "requiresCode": false,
-      "expiresAt": null,
-      "lastSeenAt": "2026-12-10",
-      "sourceUrl": "https://www.picodi.com/tr/gratis"
-    },
-    {
       "id": "picodi-gratis-154635",
       "brand": "gratis",
       "title": "Gratis Mağaza Teslimat Fırsatı",
@@ -59,10 +48,10 @@
       "sourceUrl": "https://www.picodi.com/tr/gratis"
     },
     {
-      "id": "picodi-gratis-154636",
+      "id": "picodi-gratis-157440",
       "brand": "gratis",
-      "title": "Gratis Erkek Tıraş Ürünleri",
-      "description": "42,50₺'den başlayan fiyatlarla!",
+      "title": "Gratis Erkek Parfümler",
+      "description": "131,50₺'den başlayan fiyatlarla!",
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
@@ -74,6 +63,17 @@
       "brand": "gratis",
       "title": "Gratis Kadın Parfümler",
       "description": "121,50₺'den başlayan fiyatlarla!",
+      "code": null,
+      "requiresCode": false,
+      "expiresAt": null,
+      "lastSeenAt": "2026-12-10",
+      "sourceUrl": "https://www.picodi.com/tr/gratis"
+    },
+    {
+      "id": "picodi-gratis-154636",
+      "brand": "gratis",
+      "title": "Gratis Erkek Tıraş Ürünleri",
+      "description": "42,50₺'den başlayan fiyatlarla!",
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
@@ -246,10 +246,10 @@
       "sourceUrl": "https://www.picodi.com/tr/rossmann"
     },
     {
-      "id": "picodi-rossmann-155141",
+      "id": "picodi-rossmann-156018",
       "brand": "rossmann",
-      "title": "Rossmann İle Kişisel Bakım",
-      "description": "Kişisel bakım ürünlerinde 15₺'den başlayan fiyatlar Rossmann'da!",
+      "title": "rosmann Mağazasında Büyük Aralık İndirimlreri",
+      "description": "rosmann mağazasında büyük indirimler var! Haydi ziyaret et ve faydalan!",
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
@@ -257,10 +257,10 @@
       "sourceUrl": "https://www.picodi.com/tr/rossmann"
     },
     {
-      "id": "picodi-rossmann-156018",
+      "id": "picodi-rossmann-155141",
       "brand": "rossmann",
-      "title": "rosmann Mağazasında Büyük Aralık İndirimlreri",
-      "description": "rosmann mağazasında büyük indirimler var! Haydi ziyaret et ve faydalan!",
+      "title": "Rossmann İle Kişisel Bakım",
+      "description": "Kişisel bakım ürünlerinde 15₺'den başlayan fiyatlar Rossmann'da!",
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
@@ -334,10 +334,10 @@
       "sourceUrl": "https://www.picodi.com/tr/zara"
     },
     {
-      "id": "picodi-zara-169459",
+      "id": "picodi-zara-155547",
       "brand": "zara",
-      "title": "zara Erkek Pantolonlar",
-      "description": "1150₺'den başlayan fiyatlarla!",
+      "title": "zara Kadın Elbiseler",
+      "description": "329,95₺'den başlayan fiyatlarla!",
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
@@ -345,10 +345,10 @@
       "sourceUrl": "https://www.picodi.com/tr/zara"
     },
     {
-      "id": "picodi-zara-155547",
+      "id": "picodi-zara-169459",
       "brand": "zara",
-      "title": "zara Kadın Elbiseler",
-      "description": "329,95₺'den başlayan fiyatlarla!",
+      "title": "zara Erkek Pantolonlar",
+      "description": "1150₺'den başlayan fiyatlarla!",
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
