@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-13T03:45:48.525Z",
+  "generatedAt": "2026-12-13T20:46:18.081Z",
   "campaigns": [],
   "codes": [
     {
@@ -147,13 +147,13 @@
       "sourceUrl": "https://www.picodi.com/tr/watsons"
     },
     {
-      "id": "picodi-sephora-197726",
+      "id": "picodi-sephora-164928",
       "brand": "sephora",
-      "title": "Uygulamada Seçili Ürünlerde 12.000 TL ve Üzerine Özel Set Hediye | Sephora promosyon kodu",
-      "description": "Hediyenizi almak için kodu alışverişinizde kullanın. Hediye setler 150 adet stokla sınırlıdır.",
+      "title": "Sephora Hediye Ürün Kampanyası",
+      "description": "3000 TL ve üzeri alışverişlerde 4 mini ürün ve çanta HEDİYE!",
       "code": null,
-      "requiresCode": true,
-      "expiresAt": "2026-12-31",
+      "requiresCode": false,
+      "expiresAt": null,
       "lastSeenAt": "2026-12-13",
       "sourceUrl": "https://www.picodi.com/tr/sephora"
     },
@@ -165,17 +165,6 @@
       "code": null,
       "requiresCode": true,
       "expiresAt": "2026-12-31",
-      "lastSeenAt": "2026-12-13",
-      "sourceUrl": "https://www.picodi.com/tr/sephora"
-    },
-    {
-      "id": "picodi-sephora-164928",
-      "brand": "sephora",
-      "title": "Sephora Hediye Ürün Kampanyası",
-      "description": "3000 TL ve üzeri alışverişlerde 4 mini ürün ve çanta HEDİYE!",
-      "code": null,
-      "requiresCode": false,
-      "expiresAt": null,
       "lastSeenAt": "2026-12-13",
       "sourceUrl": "https://www.picodi.com/tr/sephora"
     },
@@ -209,6 +198,17 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
+      "lastSeenAt": "2026-12-13",
+      "sourceUrl": "https://www.picodi.com/tr/sephora"
+    },
+    {
+      "id": "picodi-sephora-197726",
+      "brand": "sephora",
+      "title": "Uygulamada Seçili Ürünlerde 12.000 TL ve Üzerine Özel Set Hediye | Sephora promosyon kodu",
+      "description": "Hediyenizi almak için kodu alışverişinizde kullanın. Hediye setler 150 adet stokla sınırlıdır.",
+      "code": null,
+      "requiresCode": true,
+      "expiresAt": "2026-12-31",
       "lastSeenAt": "2026-12-13",
       "sourceUrl": "https://www.picodi.com/tr/sephora"
     },
