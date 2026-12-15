@@ -1,19 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-14T12:01:29.828Z",
+  "generatedAt": "2026-12-15T13:37:54.437Z",
   "campaigns": [],
   "codes": [
-    {
-      "id": "picodi-gratis-175417",
-      "brand": "gratis",
-      "title": "Gratis İndirimler",
-      "description": "Gratis Kart sahiplerine çeşitli indirimler!",
-      "code": null,
-      "requiresCode": false,
-      "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
-      "sourceUrl": "https://www.picodi.com/tr/gratis"
-    },
     {
       "id": "picodi-gratis-197736",
       "brand": "gratis",
@@ -22,7 +11,18 @@
       "code": null,
       "requiresCode": true,
       "expiresAt": "2026-12-21",
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
+      "sourceUrl": "https://www.picodi.com/tr/gratis"
+    },
+    {
+      "id": "picodi-gratis-175417",
+      "brand": "gratis",
+      "title": "Gratis İndirimler",
+      "description": "Gratis Kart sahiplerine çeşitli indirimler!",
+      "code": null,
+      "requiresCode": false,
+      "expiresAt": null,
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/gratis"
     },
     {
@@ -33,7 +33,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/gratis"
     },
     {
@@ -44,7 +44,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/gratis"
     },
     {
@@ -55,7 +55,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/gratis"
     },
     {
@@ -66,7 +66,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/gratis"
     },
     {
@@ -77,7 +77,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/gratis"
     },
     {
@@ -88,7 +88,40 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
+      "sourceUrl": "https://www.picodi.com/tr/gratis"
+    },
+    {
+      "id": "picodi-gratis-196086",
+      "brand": "gratis",
+      "title": "200₺'ye Kadar İndirim | Gratis promosyon kodu",
+      "description": "İşte size Gratis indirim kodu ile 200₺ ek indirim kazanma fırsatı! Sepet sayfasında kullanarak tasarruf edin.",
+      "code": null,
+      "requiresCode": true,
+      "expiresAt": null,
+      "lastSeenAt": "2026-12-15",
+      "sourceUrl": "https://www.picodi.com/tr/gratis"
+    },
+    {
+      "id": "picodi-gratis-194327",
+      "brand": "gratis",
+      "title": "Seçili Ürünlerde 100₺ İndirim | Gratis promosyon kodu",
+      "description": "Herkese 100₺ ek indirim sağlayan bir indirim kodu mevcut. Tek yapmanız gereken butona tıklayarak kuponu kopyalamak.",
+      "code": null,
+      "requiresCode": true,
+      "expiresAt": null,
+      "lastSeenAt": "2026-12-15",
+      "sourceUrl": "https://www.picodi.com/tr/gratis"
+    },
+    {
+      "id": "picodi-gratis-193388",
+      "brand": "gratis",
+      "title": "Seçili Ürünlerde 150₺ İndirim | Gratis promosyon kodu",
+      "description": "Gratis'ta 750₺ ve üzeri alışverişlerinizde kullanabileceğiniz indirim kodu ile 150₺ tasarruf edin. Bu teklif, ürün ve kampanya koşullarına göre değişiklik gösterebilir.",
+      "code": null,
+      "requiresCode": true,
+      "expiresAt": null,
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/gratis"
     },
     {
@@ -99,7 +132,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/watsons"
     },
     {
@@ -110,7 +143,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/watsons"
     },
     {
@@ -121,7 +154,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/watsons"
     },
     {
@@ -132,7 +165,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/watsons"
     },
     {
@@ -143,7 +176,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/watsons"
     },
     {
@@ -154,7 +187,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/watsons"
     },
     {
@@ -165,7 +198,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/sephora"
     },
     {
@@ -176,7 +209,7 @@
       "code": null,
       "requiresCode": true,
       "expiresAt": "2026-12-31",
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/sephora"
     },
     {
@@ -187,7 +220,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/sephora"
     },
     {
@@ -198,7 +231,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/sephora"
     },
     {
@@ -209,7 +242,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/sephora"
     },
     {
@@ -220,7 +253,7 @@
       "code": null,
       "requiresCode": true,
       "expiresAt": "2026-12-31",
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/sephora"
     },
     {
@@ -231,7 +264,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/sephora"
     },
     {
@@ -242,7 +275,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/sephora"
     },
     {
@@ -253,7 +286,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/sephora"
     },
     {
@@ -264,7 +297,29 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
+      "sourceUrl": "https://www.picodi.com/tr/sephora"
+    },
+    {
+      "id": "picodi-sephora-192016",
+      "brand": "sephora",
+      "title": "Seçili Ürünlerde %15 İndirim | Sephora promosyon kodu",
+      "description": "Sephora indirim kodu ile çevrimiçi alışverişlerinizde %15 indirim fırsatını yakalayın. Bu kampanya, güzellik ürünlerinizi daha uygun fiyatlarla almanızı sağlıyor.",
+      "code": null,
+      "requiresCode": true,
+      "expiresAt": null,
+      "lastSeenAt": "2026-12-15",
+      "sourceUrl": "https://www.picodi.com/tr/sephora"
+    },
+    {
+      "id": "picodi-sephora-191172",
+      "brand": "sephora",
+      "title": "Parfümlerde %20 Sephora promosyon kodu",
+      "description": "Seçili parfümlerde geçerli indirim kodunu kullanarak online alışverişlerinizde %20 indirim kazanın. Bu fırsatla hem şıklığınızı artırın hem de tasarruf edin!",
+      "code": null,
+      "requiresCode": true,
+      "expiresAt": null,
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/sephora"
     },
     {
@@ -275,7 +330,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/rossmann"
     },
     {
@@ -286,7 +341,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/rossmann"
     },
     {
@@ -297,7 +352,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/rossmann"
     },
     {
@@ -308,7 +363,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/rossmann"
     },
     {
@@ -319,7 +374,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/rossmann"
     },
     {
@@ -330,7 +385,40 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
+      "sourceUrl": "https://www.picodi.com/tr/rossmann"
+    },
+    {
+      "id": "picodi-rossmann-197438",
+      "brand": "rossmann",
+      "title": "İlk Siparişte 250₺ rosmann indirim kodu",
+      "description": "Rossmann sitesinden vereceğiniz ilk online siparişte bu indirim kodunu kullanarak 250₺ daha az ödeyin. Bu fırsatı kaçırmayın!",
+      "code": null,
+      "requiresCode": true,
+      "expiresAt": null,
+      "lastSeenAt": "2026-12-15",
+      "sourceUrl": "https://www.picodi.com/tr/rossmann"
+    },
+    {
+      "id": "picodi-rossmann-194402",
+      "brand": "rossmann",
+      "title": "Online Alışverişte 200₺ İndirim | rosmann indirim kodu",
+      "description": "Online alışveriş yaparken 200₺ tasarruf sağlamak için rosmann indirim kodunu kullanabileceğinizi biliyor muydunuz? Rossmann indirim kodu ile alışverişlerinizi daha ekonomik hale getirin!",
+      "code": null,
+      "requiresCode": true,
+      "expiresAt": null,
+      "lastSeenAt": "2026-12-15",
+      "sourceUrl": "https://www.picodi.com/tr/rossmann"
+    },
+    {
+      "id": "picodi-rossmann-192018",
+      "brand": "rossmann",
+      "title": "Sınırlı Süre Geçerli %10 rosmann indirim kodu",
+      "description": "Sınırlı sayıda aktif olan bu rosmann indirim koduyla, sepetinizi oluşturduğunuzda %20'ye varan indirimlerden yararlanabilirsiniz. Indirim kodunu kullanarak alışverişlerinizde tasarruf etme fırsatını kaçırmayın!",
+      "code": null,
+      "requiresCode": true,
+      "expiresAt": null,
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/rossmann"
     },
     {
@@ -341,7 +429,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/zara"
     },
     {
@@ -352,7 +440,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/zara"
     },
     {
@@ -363,7 +451,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/zara"
     },
     {
@@ -374,29 +462,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
-      "sourceUrl": "https://www.picodi.com/tr/zara"
-    },
-    {
-      "id": "picodi-zara-169459",
-      "brand": "zara",
-      "title": "zara Erkek Pantolonlar",
-      "description": "1150₺'den başlayan fiyatlarla!",
-      "code": null,
-      "requiresCode": false,
-      "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
-      "sourceUrl": "https://www.picodi.com/tr/zara"
-    },
-    {
-      "id": "picodi-zara-155548",
-      "brand": "zara",
-      "title": "zara Kadın Etekler",
-      "description": "200₺'den başlayan fiyatlarla!",
-      "code": null,
-      "requiresCode": false,
-      "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/zara"
     },
     {
@@ -407,7 +473,62 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
+      "sourceUrl": "https://www.picodi.com/tr/zara"
+    },
+    {
+      "id": "picodi-zara-169459",
+      "brand": "zara",
+      "title": "zara Erkek Pantolonlar",
+      "description": "1150₺'den başlayan fiyatlarla!",
+      "code": null,
+      "requiresCode": false,
+      "expiresAt": null,
+      "lastSeenAt": "2026-12-15",
+      "sourceUrl": "https://www.picodi.com/tr/zara"
+    },
+    {
+      "id": "picodi-zara-155548",
+      "brand": "zara",
+      "title": "zara Kadın Etekler",
+      "description": "200₺'den başlayan fiyatlarla!",
+      "code": null,
+      "requiresCode": false,
+      "expiresAt": null,
+      "lastSeenAt": "2026-12-15",
+      "sourceUrl": "https://www.picodi.com/tr/zara"
+    },
+    {
+      "id": "picodi-zara-197529",
+      "brand": "zara",
+      "title": "Sepette %15 İndirim | zara indirim kodu",
+      "description": "Sepette %15 ek indirim kazanmanızı sağlayacak indirim kodu ile seçili sezon modellerinde avantajlı alışveriş yapın! Bu fırsatı kaçırmayın!",
+      "code": null,
+      "requiresCode": true,
+      "expiresAt": null,
+      "lastSeenAt": "2026-12-15",
+      "sourceUrl": "https://www.picodi.com/tr/zara"
+    },
+    {
+      "id": "picodi-zara-189867",
+      "brand": "zara",
+      "title": "Zara Ürünlerinde %15 İndirim | zara indirim kodu",
+      "description": "Bu zara indirim kodu ile seçili sezon modellerinden yapacağınız online alışverişlerde %30 indirim kazanabilirsiniz. Alışverişinizi şimdi yaparak tasarruf fırsatını değerlendirin!",
+      "code": null,
+      "requiresCode": true,
+      "expiresAt": null,
+      "lastSeenAt": "2026-12-15",
+      "sourceUrl": "https://www.picodi.com/tr/zara"
+    },
+    {
+      "id": "picodi-zara-187333",
+      "brand": "zara",
+      "title": "%15 zara indirim kodu Net İndirim",
+      "description": "Burada yer alan zara indirim kodu ile online alışverişlerinizde %15 tasarruf sağlayabilirsiniz. Bu fırsatı kaçırmayın, sınırlı bir süre için geçerli!",
+      "code": null,
+      "requiresCode": true,
+      "expiresAt": null,
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/zara"
     },
     {
@@ -418,7 +539,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/bershka"
     },
     {
@@ -429,7 +550,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/bershka"
     },
     {
@@ -440,7 +561,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/bershka"
     },
     {
@@ -451,7 +572,40 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
+      "sourceUrl": "https://www.picodi.com/tr/bershka"
+    },
+    {
+      "id": "picodi-bershka-192581",
+      "brand": "bershka",
+      "title": "Yeni Sezonda %20 İndirim | Bershka indirim kodu",
+      "description": "Yeni sezonda satışa sunulan seçili ürünlerde, Bershka indirim kodu ile online alışverişlerde %20'ye varan indirimlerden yararlanın.",
+      "code": null,
+      "requiresCode": true,
+      "expiresAt": null,
+      "lastSeenAt": "2026-12-15",
+      "sourceUrl": "https://www.picodi.com/tr/bershka"
+    },
+    {
+      "id": "picodi-bershka-189265",
+      "brand": "bershka",
+      "title": "Alt Limitsiz Ekstra %15 Bershka indirim kodu",
+      "description": "İndirim kodu kullanarak Bershka'tan yapacağınız alışverişlerde %40'a varan indirimler yakalayın. Alışverişlerinizi şimdi indirimli fiyatlarla tamamlayabilirsiniz.",
+      "code": null,
+      "requiresCode": true,
+      "expiresAt": null,
+      "lastSeenAt": "2026-12-15",
+      "sourceUrl": "https://www.picodi.com/tr/bershka"
+    },
+    {
+      "id": "picodi-bershka-196793",
+      "brand": "bershka",
+      "title": "Bershka sitesinde süper Black Friday kampanyaları",
+      "description": "Parayı sadece değdiğinde harca! Bershka sitesinde Black Friday ideal bir an.",
+      "code": null,
+      "requiresCode": false,
+      "expiresAt": null,
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/bershka"
     },
     {
@@ -462,7 +616,18 @@
       "code": null,
       "requiresCode": true,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
+      "sourceUrl": "https://www.picodi.com/tr/pullandbear"
+    },
+    {
+      "id": "picodi-pullandbear-197755",
+      "brand": "pullandbear",
+      "title": "%10 indirim: Pull and Bear Karıştır ve Eşleştir",
+      "description": "Karıştır ve Eşleştir %10 indirim",
+      "code": null,
+      "requiresCode": false,
+      "expiresAt": "2026-12-16",
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/pullandbear"
     },
     {
@@ -473,7 +638,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/pullandbear"
     },
     {
@@ -484,7 +649,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/pullandbear"
     },
     {
@@ -495,7 +660,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/pullandbear"
     },
     {
@@ -506,7 +671,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/pullandbear"
     },
     {
@@ -517,7 +682,40 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
+      "sourceUrl": "https://www.picodi.com/tr/pullandbear"
+    },
+    {
+      "id": "picodi-pullandbear-195272",
+      "brand": "pullandbear",
+      "title": "Seçili Ürünlerde %15 Pull and Bear indirim kodu",
+      "description": "Bu Pull and Bear indirim koduyla seçili STWD ürünlerinde %30'a varan indirimlerden yararlanabilirsiniz. Ayrıca, bu fırsatı kaçırmamak için alışverişlerinizi hemen yapın!",
+      "code": null,
+      "requiresCode": true,
+      "expiresAt": null,
+      "lastSeenAt": "2026-12-15",
+      "sourceUrl": "https://www.picodi.com/tr/pullandbear"
+    },
+    {
+      "id": "picodi-pullandbear-194500",
+      "brand": "pullandbear",
+      "title": "Pull&Bear'da 1000₺ ve Üzerine 200₺ İndirim | Pull and Bear indirim kodu",
+      "description": "PULL&BEAR'da indirim kodunu kullanarak 1000₺ ve üzeri alışverişlerinizde 200₺ indirim kazanın. Bu fırsatı kaçırmayın!",
+      "code": null,
+      "requiresCode": true,
+      "expiresAt": null,
+      "lastSeenAt": "2026-12-15",
+      "sourceUrl": "https://www.picodi.com/tr/pullandbear"
+    },
+    {
+      "id": "picodi-pullandbear-191688",
+      "brand": "pullandbear",
+      "title": "Geçerli Siparişlerde %15 İndirim | Pull and Bear indirim kodu",
+      "description": "Pull&Bear indirim kodunu kullanarak geçerli siparişlerde %15 indirim kazanabilirsiniz. Bu fırsattan yararlanarak alışverişinizi daha avantajlı hale getirin.",
+      "code": null,
+      "requiresCode": true,
+      "expiresAt": null,
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/pullandbear"
     },
     {
@@ -528,7 +726,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/stradivarius"
     },
     {
@@ -539,7 +737,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/stradivarius"
     },
     {
@@ -550,7 +748,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/stradivarius"
     },
     {
@@ -561,18 +759,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
-      "sourceUrl": "https://www.picodi.com/tr/stradivarius"
-    },
-    {
-      "id": "picodi-stradivarius-154639",
-      "brand": "stradivarius",
-      "title": "Stradivarius Mağaza Teslimat Fırsatı",
-      "description": "Mağazaya teslimat ücretsiz!",
-      "code": null,
-      "requiresCode": false,
-      "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/stradivarius"
     },
     {
@@ -583,7 +770,51 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
+      "sourceUrl": "https://www.picodi.com/tr/stradivarius"
+    },
+    {
+      "id": "picodi-stradivarius-154639",
+      "brand": "stradivarius",
+      "title": "Stradivarius Mağaza Teslimat Fırsatı",
+      "description": "Mağazaya teslimat ücretsiz!",
+      "code": null,
+      "requiresCode": false,
+      "expiresAt": null,
+      "lastSeenAt": "2026-12-15",
+      "sourceUrl": "https://www.picodi.com/tr/stradivarius"
+    },
+    {
+      "id": "picodi-stradivarius-196087",
+      "brand": "stradivarius",
+      "title": "500 TL İndirim | Stradivarius indirim kodu",
+      "description": "500 TL tasarruf için alışverişinizde indirim kuponundan yararlanın.",
+      "code": null,
+      "requiresCode": true,
+      "expiresAt": null,
+      "lastSeenAt": "2026-12-15",
+      "sourceUrl": "https://www.picodi.com/tr/stradivarius"
+    },
+    {
+      "id": "picodi-stradivarius-195226",
+      "brand": "stradivarius",
+      "title": "Sınırlı Süre %20 | Stradivarius indirim kodu",
+      "description": "Sınırlı sayıda kullanım için geçerli olan bu Stradivarius indirim kodu ile seçili Stradivarius ürünlerinde %20 indirim kazanın!",
+      "code": null,
+      "requiresCode": true,
+      "expiresAt": null,
+      "lastSeenAt": "2026-12-15",
+      "sourceUrl": "https://www.picodi.com/tr/stradivarius"
+    },
+    {
+      "id": "picodi-stradivarius-194497",
+      "brand": "stradivarius",
+      "title": "Seçili Aksesuarlarda %40'a Varan İndirim | Stradivarius indirim kodu",
+      "description": "Stradivarius indirim kodu ile seçili aksesuarlarda %40'a varan indirim kazanın! Alışverişlerinizi kolayca yaparak bu fırsatı değerlendirebilirsiniz.",
+      "code": null,
+      "requiresCode": true,
+      "expiresAt": null,
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/stradivarius"
     },
     {
@@ -594,7 +825,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/oysho"
     },
     {
@@ -605,7 +836,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/oysho"
     },
     {
@@ -616,7 +847,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/oysho"
     },
     {
@@ -627,7 +858,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/oysho"
     },
     {
@@ -638,7 +869,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/oysho"
     },
     {
@@ -649,7 +880,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/oysho"
     },
     {
@@ -660,7 +891,40 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-14",
+      "lastSeenAt": "2026-12-15",
+      "sourceUrl": "https://www.picodi.com/tr/oysho"
+    },
+    {
+      "id": "picodi-oysho-195556",
+      "brand": "oysho",
+      "title": "Mobil Uygulama Üzerinden %10 İndirim | oysho indirim kodu",
+      "description": "Oysho mobil uygulamasını indiren yeni kullanıcılar, ilk online alışverişlerinde indirim kodu ile 100₺ tasarruf elde edebilirler. Bu fırsatla birlikte ilk alışveriş deneyiminizi daha avantajlı hale getirin!",
+      "code": null,
+      "requiresCode": true,
+      "expiresAt": null,
+      "lastSeenAt": "2026-12-15",
+      "sourceUrl": "https://www.picodi.com/tr/oysho"
+    },
+    {
+      "id": "picodi-oysho-194396",
+      "brand": "oysho",
+      "title": "Mobil Uygulamada %20 İndirim | oysho indirim kodu",
+      "description": "Mobil uygulamadan vereceğiniz ilk online siparişlerinizde %20 indirim kazanmak için oysho indirim kodunu kullanabilirsiniz. Bu fırsatı kaçırmayın!",
+      "code": null,
+      "requiresCode": true,
+      "expiresAt": null,
+      "lastSeenAt": "2026-12-15",
+      "sourceUrl": "https://www.picodi.com/tr/oysho"
+    },
+    {
+      "id": "picodi-oysho-190935",
+      "brand": "oysho",
+      "title": "Mobil Alışverişlerde %15 İndirim | oysho indirim kodu",
+      "description": "Mobil uygulama üzerinden yapılacak alışverişlerde, Oysho indirim kodu ile %15 indirim kazanın. Bu fırsatla alışveriş yaparken daha fazla tasarruf edin!",
+      "code": null,
+      "requiresCode": true,
+      "expiresAt": null,
+      "lastSeenAt": "2026-12-15",
       "sourceUrl": "https://www.picodi.com/tr/oysho"
     }
   ]
