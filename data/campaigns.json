@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T08:18:36.385Z",
+  "generatedAt": "2026-12-16T20:41:53.909Z",
   "campaigns": [],
   "codes": [
     {
@@ -653,6 +653,17 @@
       "sourceUrl": "https://www.picodi.com/tr/pullandbear"
     },
     {
+      "id": "picodi-pullandbear-197801",
+      "brand": "pullandbear",
+      "title": "Karıştır ve Eşleştir’de %10 indirim",
+      "description": "Karıştır ve Eşleştir %10 indirim",
+      "code": null,
+      "requiresCode": false,
+      "expiresAt": "2026-12-18",
+      "lastSeenAt": "2026-12-16",
+      "sourceUrl": "https://www.picodi.com/tr/pullandbear"
+    },
+    {
       "id": "picodi-pullandbear-187813",
       "brand": "pullandbear",
       "title": "10% Pull and Bear İndirim Kampanyası",
@@ -741,17 +752,6 @@
       "sourceUrl": "https://www.picodi.com/tr/pullandbear"
     },
     {
-      "id": "picodi-stradivarius-194353",
-      "brand": "stradivarius",
-      "title": "Fırsatı kaçırma! Stradivarius uygulamasında %40’a varan indirim!",
-      "description": "Fırsatların tadını çıkarın! Stradivarius'ta %40'a varan indirimlerle alışverişinizi daha uygun hale getirin.",
-      "code": null,
-      "requiresCode": false,
-      "expiresAt": null,
-      "lastSeenAt": "2026-12-16",
-      "sourceUrl": "https://www.picodi.com/tr/stradivarius"
-    },
-    {
       "id": "picodi-stradivarius-155813",
       "brand": "stradivarius",
       "title": "Stradivarius Mağazasında Özel Kampanya | Aralık",
@@ -800,6 +800,17 @@
       "brand": "stradivarius",
       "title": "Stradivarius Mağaza Teslimat Fırsatı",
       "description": "Mağazaya teslimat ücretsiz!",
+      "code": null,
+      "requiresCode": false,
+      "expiresAt": null,
+      "lastSeenAt": "2026-12-16",
+      "sourceUrl": "https://www.picodi.com/tr/stradivarius"
+    },
+    {
+      "id": "picodi-stradivarius-194353",
+      "brand": "stradivarius",
+      "title": "Fırsatı kaçırma! Stradivarius uygulamasında %40’a varan indirim!",
+      "description": "Fırsatların tadını çıkarın! Stradivarius'ta %40'a varan indirimlerle alışverişinizi daha uygun hale getirin.",
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
@@ -862,28 +873,6 @@
       "sourceUrl": "https://www.picodi.com/tr/oysho"
     },
     {
-      "id": "picodi-oysho-125802",
-      "brand": "oysho",
-      "title": "Oysho Ücretsiz Kargo Kampanyası",
-      "description": "Mağazaya teslimatta kargo ücreti yok!",
-      "code": null,
-      "requiresCode": false,
-      "expiresAt": null,
-      "lastSeenAt": "2026-12-16",
-      "sourceUrl": "https://www.picodi.com/tr/oysho"
-    },
-    {
-      "id": "picodi-oysho-152356",
-      "brand": "oysho",
-      "title": "Oysho İç Giyim Yeni Gelenler",
-      "description": "199,95₺'den başlayan fiyatlarla!",
-      "code": null,
-      "requiresCode": false,
-      "expiresAt": null,
-      "lastSeenAt": "2026-12-16",
-      "sourceUrl": "https://www.picodi.com/tr/oysho"
-    },
-    {
       "id": "picodi-oysho-156301",
       "brand": "oysho",
       "title": "oysho Kadın Elbise ve Tulumlar",
@@ -910,6 +899,28 @@
       "brand": "oysho",
       "title": "oysho Kadın Plaj Giyim",
       "description": "399,95₺'den başlayan fiyatlarla!",
+      "code": null,
+      "requiresCode": false,
+      "expiresAt": null,
+      "lastSeenAt": "2026-12-16",
+      "sourceUrl": "https://www.picodi.com/tr/oysho"
+    },
+    {
+      "id": "picodi-oysho-125802",
+      "brand": "oysho",
+      "title": "Oysho Ücretsiz Kargo Kampanyası",
+      "description": "Mağazaya teslimatta kargo ücreti yok!",
+      "code": null,
+      "requiresCode": false,
+      "expiresAt": null,
+      "lastSeenAt": "2026-12-16",
+      "sourceUrl": "https://www.picodi.com/tr/oysho"
+    },
+    {
+      "id": "picodi-oysho-152356",
+      "brand": "oysho",
+      "title": "Oysho İç Giyim Yeni Gelenler",
+      "description": "199,95₺'den başlayan fiyatlarla!",
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
