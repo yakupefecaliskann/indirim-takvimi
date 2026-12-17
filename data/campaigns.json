@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T04:20:57.977Z",
+  "generatedAt": "2026-12-17T12:14:46.023Z",
   "campaigns": [],
   "codes": [
     {
@@ -235,17 +235,6 @@
       "sourceUrl": "https://www.picodi.com/tr/sephora"
     },
     {
-      "id": "picodi-sephora-164928",
-      "brand": "sephora",
-      "title": "Sephora Hediye Ürün Kampanyası",
-      "description": "3000 TL ve üzeri alışverişlerde 4 mini ürün ve çanta HEDİYE!",
-      "code": null,
-      "requiresCode": false,
-      "expiresAt": null,
-      "lastSeenAt": "2026-12-17",
-      "sourceUrl": "https://www.picodi.com/tr/sephora"
-    },
-    {
       "id": "picodi-sephora-197726",
       "brand": "sephora",
       "title": "Uygulamada Seçili Ürünlerde 12.000 TL ve Üzerine Özel Set Hediye | Sephora promosyon kodu",
@@ -253,6 +242,17 @@
       "code": null,
       "requiresCode": true,
       "expiresAt": "2026-12-31",
+      "lastSeenAt": "2026-12-17",
+      "sourceUrl": "https://www.picodi.com/tr/sephora"
+    },
+    {
+      "id": "picodi-sephora-164928",
+      "brand": "sephora",
+      "title": "Sephora Hediye Ürün Kampanyası",
+      "description": "3000 TL ve üzeri alışverişlerde 4 mini ürün ve çanta HEDİYE!",
+      "code": null,
+      "requiresCode": false,
+      "expiresAt": null,
       "lastSeenAt": "2026-12-17",
       "sourceUrl": "https://www.picodi.com/tr/sephora"
     },
@@ -389,10 +389,10 @@
       "sourceUrl": "https://www.picodi.com/tr/rossmann"
     },
     {
-      "id": "picodi-rossmann-155141",
+      "id": "picodi-rossmann-155354",
       "brand": "rossmann",
-      "title": "Rossmann İle Kişisel Bakım",
-      "description": "Kişisel bakım ürünlerinde 15₺'den başlayan fiyatlar Rossmann'da!",
+      "title": "Rossmann Erkek Bakım",
+      "description": "22,50₺'den başlayan fiyatlarla!",
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
@@ -400,10 +400,10 @@
       "sourceUrl": "https://www.picodi.com/tr/rossmann"
     },
     {
-      "id": "picodi-rossmann-155354",
+      "id": "picodi-rossmann-155141",
       "brand": "rossmann",
-      "title": "Rossmann Erkek Bakım",
-      "description": "22,50₺'den başlayan fiyatlarla!",
+      "title": "Rossmann İle Kişisel Bakım",
+      "description": "Kişisel bakım ürünlerinde 15₺'den başlayan fiyatlar Rossmann'da!",
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
@@ -477,6 +477,17 @@
       "sourceUrl": "https://www.picodi.com/tr/zara"
     },
     {
+      "id": "picodi-zara-169459",
+      "brand": "zara",
+      "title": "zara Erkek Pantolonlar",
+      "description": "1150₺'den başlayan fiyatlarla!",
+      "code": null,
+      "requiresCode": false,
+      "expiresAt": null,
+      "lastSeenAt": "2026-12-17",
+      "sourceUrl": "https://www.picodi.com/tr/zara"
+    },
+    {
       "id": "picodi-zara-148347",
       "brand": "zara",
       "title": "Zara Ücretsiz Kargo Kampanyası",
@@ -503,17 +514,6 @@
       "brand": "zara",
       "title": "Zara Kadın İç Giyim",
       "description": "280₺'den başlayan fiyatlarla!",
-      "code": null,
-      "requiresCode": false,
-      "expiresAt": null,
-      "lastSeenAt": "2026-12-17",
-      "sourceUrl": "https://www.picodi.com/tr/zara"
-    },
-    {
-      "id": "picodi-zara-169459",
-      "brand": "zara",
-      "title": "zara Erkek Pantolonlar",
-      "description": "1150₺'den başlayan fiyatlarla!",
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
@@ -774,10 +774,10 @@
       "sourceUrl": "https://www.picodi.com/tr/stradivarius"
     },
     {
-      "id": "picodi-stradivarius-192797",
+      "id": "picodi-stradivarius-191890",
       "brand": "stradivarius",
-      "title": "Stradivarius’ta ayakkabı alışverişinde %20’ye varan tasarruf!",
-      "description": "Stradivarius’ta ayakkabı alışverişlerinizde %20’ye varan tasarruf fırsatını yakalayın! Fırsatlar sınırlı stoklar ile geçerlidir.",
+      "title": "2599 TL ve üzeri alışverişlerde Stradivarius’ta kargo bedava",
+      "description": "2599₺ ve üzeri siparişlerde kargo ücreti alınmıyor, bu fırsatı kaçırmayın! Ücretsiz kargo avantajıyla alışverişinizi daha da cazip hale getirin.",
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
@@ -785,10 +785,10 @@
       "sourceUrl": "https://www.picodi.com/tr/stradivarius"
     },
     {
-      "id": "picodi-stradivarius-191890",
+      "id": "picodi-stradivarius-192797",
       "brand": "stradivarius",
-      "title": "2599 TL ve üzeri alışverişlerde Stradivarius’ta kargo bedava",
-      "description": "2599₺ ve üzeri siparişlerde kargo ücreti alınmıyor, bu fırsatı kaçırmayın! Ücretsiz kargo avantajıyla alışverişinizi daha da cazip hale getirin.",
+      "title": "Stradivarius’ta ayakkabı alışverişinde %20’ye varan tasarruf!",
+      "description": "Stradivarius’ta ayakkabı alışverişlerinizde %20’ye varan tasarruf fırsatını yakalayın! Fırsatlar sınırlı stoklar ile geçerlidir.",
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
