@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T21:43:42.921Z",
+  "generatedAt": "2026-12-18T03:40:38.432Z",
   "campaigns": [],
   "codes": [
     {
@@ -11,7 +11,7 @@
       "code": null,
       "requiresCode": true,
       "expiresAt": "2026-12-21",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/gratis"
     },
     {
@@ -22,7 +22,7 @@
       "code": null,
       "requiresCode": true,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/gratis"
     },
     {
@@ -33,7 +33,7 @@
       "code": null,
       "requiresCode": true,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/gratis"
     },
     {
@@ -44,7 +44,7 @@
       "code": null,
       "requiresCode": true,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/gratis"
     },
     {
@@ -55,7 +55,7 @@
       "code": null,
       "requiresCode": true,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/gratis"
     },
     {
@@ -66,7 +66,7 @@
       "code": null,
       "requiresCode": true,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/gratis"
     },
     {
@@ -77,7 +77,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": "2027-01-31",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/watsons"
     },
     {
@@ -88,7 +88,7 @@
       "code": null,
       "requiresCode": true,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/watsons"
     },
     {
@@ -99,7 +99,7 @@
       "code": null,
       "requiresCode": true,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/watsons"
     },
     {
@@ -110,7 +110,7 @@
       "code": null,
       "requiresCode": true,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/watsons"
     },
     {
@@ -121,7 +121,7 @@
       "code": null,
       "requiresCode": true,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/watsons"
     },
     {
@@ -132,7 +132,7 @@
       "code": null,
       "requiresCode": true,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/watsons"
     },
     {
@@ -143,7 +143,7 @@
       "code": null,
       "requiresCode": true,
       "expiresAt": "2026-12-31",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/sephora"
     },
     {
@@ -154,7 +154,7 @@
       "code": null,
       "requiresCode": true,
       "expiresAt": "2026-12-31",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/sephora"
     },
     {
@@ -165,7 +165,7 @@
       "code": null,
       "requiresCode": true,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/sephora"
     },
     {
@@ -176,40 +176,40 @@
       "code": null,
       "requiresCode": true,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/sephora"
     },
     {
-      "id": "picodi-sephora-197038",
+      "id": "picodi-sephora-164928",
       "brand": "sephora",
-      "title": "Black Friday 2026 indirimleri Sephora sitesinde",
-      "description": "Zaman kaybetme: Sephora sitesine gir ve Black Friday için neler hazırlandığını gör.",
+      "title": "Sephora Hediye Ürün Kampanyası",
+      "description": "3000 TL ve üzeri alışverişlerde 4 mini ürün ve çanta HEDİYE!",
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/sephora"
     },
     {
-      "id": "picodi-sephora-192314",
+      "id": "picodi-sephora-163119",
       "brand": "sephora",
-      "title": "Sephora'da Seçili Ürünlerde %50 İndirim",
-      "description": "Sephora'da seçili ürünlerde %50'ye varan büyük indirim fırsatını değerlendirin. Şimdi alışveriş yaparak tasarruf edin!",
+      "title": "Sephora Ücretsiz Kargo Kampanyası",
+      "description": "1000₺ ve üzeri Sephora alışverişlerinize ücretsiz kargo fırsatı!",
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/sephora"
     },
     {
-      "id": "picodi-sephora-192313",
+      "id": "picodi-sephora-155994",
       "brand": "sephora",
-      "title": "Babalar Gününde Güneş, Cilt ve Saç Alışverişlerinde 2. Üründe %30 İndirim",
-      "description": "Babalar Günü'nde cilt ve saç ürünlerinde %30 indirim fırsatını kaçırmayın! İkinci ürün alımlarınızda bu avantajdan faydalanarak tasarruf edin.",
+      "title": "BU Aralık Kampanyalarına Göz At!",
+      "description": "Bugün Büyük Sephora Tasarrufu! Sephora promosyon kodu gerekli değildir.",
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/sephora"
     },
     {
@@ -220,7 +220,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": "2027-01-31",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/rossmann"
     },
     {
@@ -231,7 +231,7 @@
       "code": null,
       "requiresCode": true,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/rossmann"
     },
     {
@@ -242,7 +242,7 @@
       "code": null,
       "requiresCode": true,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/rossmann"
     },
     {
@@ -253,18 +253,29 @@
       "code": null,
       "requiresCode": true,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/rossmann"
     },
     {
-      "id": "picodi-rossmann-197027",
+      "id": "picodi-rossmann-157165",
       "brand": "rossmann",
-      "title": "rosmann sitesinde efsane Black Friday kampanyaları",
-      "description": "Black Friday ile tam fiyatlara elveda! rosmann sitesinde fiyatların düşüp düşmediğini kontrol et.",
+      "title": "Rossmann Makyaj",
+      "description": "24,50₺'den başlayan fiyatlarla!",
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
+      "sourceUrl": "https://www.picodi.com/tr/rossmann"
+    },
+    {
+      "id": "picodi-rossmann-156293",
+      "brand": "rossmann",
+      "title": "rosmann Erkek Duş Jelleri",
+      "description": "22,50₺'den başlayan fiyatlarla!",
+      "code": null,
+      "requiresCode": false,
+      "expiresAt": null,
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/rossmann"
     },
     {
@@ -275,7 +286,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": "2027-01-31",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/zara"
     },
     {
@@ -286,7 +297,7 @@
       "code": null,
       "requiresCode": true,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/zara"
     },
     {
@@ -297,7 +308,7 @@
       "code": null,
       "requiresCode": true,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/zara"
     },
     {
@@ -308,18 +319,29 @@
       "code": null,
       "requiresCode": true,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/zara"
     },
     {
-      "id": "picodi-zara-197122",
+      "id": "picodi-zara-169459",
       "brand": "zara",
-      "title": "Black Friday 2026: zara sitesinde promosyonlar yakında",
-      "description": "Black Friday için zara sitesinde neler hazırlandığını ilk sen mi öğrenmek istiyorsun? Siteye gir.",
+      "title": "zara Erkek Pantolonlar",
+      "description": "1150₺'den başlayan fiyatlarla!",
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
+      "sourceUrl": "https://www.picodi.com/tr/zara"
+    },
+    {
+      "id": "picodi-zara-158230",
+      "brand": "zara",
+      "title": "Zara Kadın İç Giyim",
+      "description": "280₺'den başlayan fiyatlarla!",
+      "code": null,
+      "requiresCode": false,
+      "expiresAt": null,
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/zara"
     },
     {
@@ -330,7 +352,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": "2027-01-31",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/bershka"
     },
     {
@@ -341,7 +363,7 @@
       "code": null,
       "requiresCode": true,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/bershka"
     },
     {
@@ -352,29 +374,40 @@
       "code": null,
       "requiresCode": true,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/bershka"
     },
     {
-      "id": "picodi-bershka-196793",
+      "id": "picodi-bershka-157405",
       "brand": "bershka",
-      "title": "Bershka sitesinde süper Black Friday kampanyaları",
-      "description": "Parayı sadece değdiğinde harca! Bershka sitesinde Black Friday ideal bir an.",
+      "title": "Bershka | BSK Teen Pantolon ve Kargo Pantolon",
+      "description": "300,95₺'den başlayan fiyatlarla!",
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/bershka"
     },
     {
-      "id": "picodi-bershka-187512",
+      "id": "picodi-bershka-157404",
       "brand": "bershka",
-      "title": "%50 Bershka İndirim Kampanyası",
-      "description": "%50'ye varan Büyük Bershka İndirimleri başladı!",
+      "title": "Bershka | BSK Teen Sweatshirt ve Kazak",
+      "description": "370,90₺'den başlayan fiyatlarla!",
       "code": null,
       "requiresCode": false,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
+      "sourceUrl": "https://www.picodi.com/tr/bershka"
+    },
+    {
+      "id": "picodi-bershka-155228",
+      "brand": "bershka",
+      "title": "Bershka | BSK Teen Tişört & Top",
+      "description": "199,95₺'den başlayan fiyatlar + indirimlerle!",
+      "code": null,
+      "requiresCode": false,
+      "expiresAt": null,
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/bershka"
     },
     {
@@ -385,7 +418,7 @@
       "code": null,
       "requiresCode": true,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/pullandbear"
     },
     {
@@ -396,7 +429,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": "2026-12-18",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/pullandbear"
     },
     {
@@ -407,7 +440,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": "2027-01-31",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/pullandbear"
     },
     {
@@ -418,7 +451,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": "2027-01-31",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/pullandbear"
     },
     {
@@ -429,7 +462,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": "2027-01-31",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/pullandbear"
     },
     {
@@ -440,7 +473,7 @@
       "code": null,
       "requiresCode": true,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/pullandbear"
     },
     {
@@ -451,7 +484,7 @@
       "code": null,
       "requiresCode": true,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/pullandbear"
     },
     {
@@ -462,7 +495,7 @@
       "code": null,
       "requiresCode": true,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/pullandbear"
     },
     {
@@ -473,7 +506,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": "2027-01-31",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/stradivarius"
     },
     {
@@ -484,7 +517,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": "2027-01-31",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/stradivarius"
     },
     {
@@ -495,7 +528,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": "2027-01-31",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/stradivarius"
     },
     {
@@ -506,7 +539,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": "2026-12-19",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/stradivarius"
     },
     {
@@ -517,7 +550,7 @@
       "code": null,
       "requiresCode": true,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/stradivarius"
     },
     {
@@ -528,7 +561,7 @@
       "code": null,
       "requiresCode": true,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/stradivarius"
     },
     {
@@ -539,7 +572,7 @@
       "code": null,
       "requiresCode": true,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/stradivarius"
     },
     {
@@ -550,7 +583,7 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": "2027-01-31",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/oysho"
     },
     {
@@ -561,7 +594,7 @@
       "code": null,
       "requiresCode": true,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/oysho"
     },
     {
@@ -572,7 +605,7 @@
       "code": null,
       "requiresCode": true,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/oysho"
     },
     {
@@ -583,7 +616,7 @@
       "code": null,
       "requiresCode": true,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/oysho"
     },
     {
@@ -594,7 +627,7 @@
       "code": null,
       "requiresCode": true,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/oysho"
     },
     {
@@ -605,7 +638,7 @@
       "code": null,
       "requiresCode": true,
       "expiresAt": null,
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "sourceUrl": "https://www.picodi.com/tr/oysho"
     }
   ]
