@@ -1,8 +1,19 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T17:16:15.704Z",
+  "generatedAt": "2026-12-18T21:30:20.157Z",
   "campaigns": [],
   "codes": [
+    {
+      "id": "picodi-gratis-197736",
+      "brand": "gratis",
+      "title": "Kışa Özel 200₺ Gratis promosyon kodu",
+      "description": "Kışa özel indirim kodu ile online siparişlerinizde 200₺ tasarruf edin. Bu fırsatı kaçırmayın ve kış alışverişinizi avantajlı hale getirin!",
+      "code": null,
+      "requiresCode": true,
+      "expiresAt": null,
+      "lastSeenAt": "2026-12-18",
+      "sourceUrl": "https://www.picodi.com/tr/gratis"
+    },
     {
       "id": "picodi-gratis-196086",
       "brand": "gratis",
@@ -41,17 +52,6 @@
       "brand": "gratis",
       "title": "Sepette Ekstra %15 İndirim | Gratis promosyon kodu",
       "description": "Bu Gratis indirim kodunu kullanarak online alışverişlerinizde ekstra %15 indirim kazanın! Haydi, fırsatı kaçırmayın!",
-      "code": null,
-      "requiresCode": true,
-      "expiresAt": null,
-      "lastSeenAt": "2026-12-18",
-      "sourceUrl": "https://www.picodi.com/tr/gratis"
-    },
-    {
-      "id": "picodi-gratis-192278",
-      "brand": "gratis",
-      "title": "10₺ Değerinde İndirim | Gratis promosyon kodu",
-      "description": "Seçili ürünlerde anında 10₺ indirim kazanmak için Gratis'te bu promosyon kodunu kullanın. Şimdi tasarruf etme zamanı!",
       "code": null,
       "requiresCode": true,
       "expiresAt": null,
