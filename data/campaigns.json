@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T03:19:21.507Z",
+  "generatedAt": "2026-12-20T11:29:51.269Z",
   "campaigns": [],
   "codes": [
     {
@@ -411,13 +411,13 @@
       "sourceUrl": "https://www.picodi.com/tr/pullandbear"
     },
     {
-      "id": "picodi-pullandbear-197858",
+      "id": "picodi-pullandbear-197915",
       "brand": "pullandbear",
       "title": "Karıştır ve Eşleştir ürünlerinde %10 indirim",
       "description": "Karıştır ve Eşleştir %10 indirim",
       "code": null,
       "requiresCode": false,
-      "expiresAt": "2026-12-20",
+      "expiresAt": "2026-12-22",
       "lastSeenAt": "2026-12-20",
       "sourceUrl": "https://www.picodi.com/tr/pullandbear"
     },
@@ -521,13 +521,13 @@
       "sourceUrl": "https://www.picodi.com/tr/stradivarius"
     },
     {
-      "id": "picodi-stradivarius-197877",
+      "id": "picodi-stradivarius-197914",
       "brand": "stradivarius",
-      "title": "2599 TL’den itibaren indirimsiz yeni koleksiyon ürünlerinde ücretsiz kargo",
-      "description": "*2599 TL’den itibaren ücretsiz kargo sadece hiçbir indirimin uygulanmadığı yeni koleksiyon ürünlerinde geçerlidir.",
+      "title": "Stradivarius’ta indirimsiz yeni koleksiyon ürünlerinde 2599 TL’den itibaren ücretsiz kargo",
+      "description": "*2599 TL’den itibaren ücretsiz kargo sadece hiçbir indirimin uygulanmadığı yeni koleksiyon ürünlerinde geçerlidir. Yalnızca indirimsiz ürünlerde geçerlidir..",
       "code": null,
       "requiresCode": false,
-      "expiresAt": "2026-12-20",
+      "expiresAt": "2026-12-22",
       "lastSeenAt": "2026-12-20",
       "sourceUrl": "https://www.picodi.com/tr/stradivarius"
     },
