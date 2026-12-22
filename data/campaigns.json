@@ -1,8 +1,52 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T05:57:24.177Z",
+  "generatedAt": "2026-12-22T13:36:02.877Z",
   "campaigns": [],
   "codes": [
+    {
+      "id": "picodi-gratis-197983",
+      "brand": "gratis",
+      "title": "Gratis Erkek Parfümler",
+      "description": "131,50₺'den başlayan fiyatlarla!",
+      "code": null,
+      "requiresCode": false,
+      "expiresAt": "2027-03-31",
+      "lastSeenAt": "2026-12-22",
+      "sourceUrl": "https://www.picodi.com/tr/gratis"
+    },
+    {
+      "id": "picodi-gratis-197982",
+      "brand": "gratis",
+      "title": "Gratis Kadın Parfümler",
+      "description": "121,50₺'den başlayan fiyatlarla!",
+      "code": null,
+      "requiresCode": false,
+      "expiresAt": "2027-03-31",
+      "lastSeenAt": "2026-12-22",
+      "sourceUrl": "https://www.picodi.com/tr/gratis"
+    },
+    {
+      "id": "picodi-gratis-197984",
+      "brand": "gratis",
+      "title": "Gratis Makyaj Ürünleri",
+      "description": "13₺'den başlayan fiyatlarla!",
+      "code": null,
+      "requiresCode": false,
+      "expiresAt": "2027-03-31",
+      "lastSeenAt": "2026-12-22",
+      "sourceUrl": "https://www.picodi.com/tr/gratis"
+    },
+    {
+      "id": "picodi-gratis-197985",
+      "brand": "gratis",
+      "title": "Gratis İndirimler",
+      "description": "Gratis Kart sahiplerine çeşitli indirimler!",
+      "code": null,
+      "requiresCode": false,
+      "expiresAt": "2027-03-31",
+      "lastSeenAt": "2026-12-22",
+      "sourceUrl": "https://www.picodi.com/tr/gratis"
+    },
     {
       "id": "picodi-gratis-197736",
       "brand": "gratis",
@@ -30,28 +74,6 @@
       "brand": "gratis",
       "title": "Seçili Ürünlerde 100₺ İndirim | Gratis promosyon kodu",
       "description": "Herkese 100₺ ek indirim sağlayan bir indirim kodu mevcut. Tek yapmanız gereken butona tıklayarak kuponu kopyalamak.",
-      "code": null,
-      "requiresCode": true,
-      "expiresAt": null,
-      "lastSeenAt": "2026-12-22",
-      "sourceUrl": "https://www.picodi.com/tr/gratis"
-    },
-    {
-      "id": "picodi-gratis-193388",
-      "brand": "gratis",
-      "title": "Seçili Ürünlerde 150₺ İndirim | Gratis promosyon kodu",
-      "description": "Gratis'ta 750₺ ve üzeri alışverişlerinizde kullanabileceğiniz indirim kodu ile 150₺ tasarruf edin. Bu teklif, ürün ve kampanya koşullarına göre değişiklik gösterebilir.",
-      "code": null,
-      "requiresCode": true,
-      "expiresAt": null,
-      "lastSeenAt": "2026-12-22",
-      "sourceUrl": "https://www.picodi.com/tr/gratis"
-    },
-    {
-      "id": "picodi-gratis-193538",
-      "brand": "gratis",
-      "title": "Sepette Ekstra %15 İndirim | Gratis promosyon kodu",
-      "description": "Bu Gratis indirim kodunu kullanarak online alışverişlerinizde ekstra %15 indirim kazanın! Haydi, fırsatı kaçırmayın!",
       "code": null,
       "requiresCode": true,
       "expiresAt": null,
@@ -123,28 +145,6 @@
       "expiresAt": null,
       "lastSeenAt": "2026-12-22",
       "sourceUrl": "https://www.picodi.com/tr/watsons"
-    },
-    {
-      "id": "picodi-sephora-197727",
-      "brand": "sephora",
-      "title": "Uygulamada Seçili Ürünlerde 10.000 TL ve Üzerine Hediye Set | Sephora promosyon kodu",
-      "description": "3.000 TL değerindeki özel seti kazanmak için minimum alışveriş tutarını tek seferde tamamlayın ve kodu kullanın.",
-      "code": null,
-      "requiresCode": true,
-      "expiresAt": "2026-12-31",
-      "lastSeenAt": "2026-12-22",
-      "sourceUrl": "https://www.picodi.com/tr/sephora"
-    },
-    {
-      "id": "picodi-sephora-197726",
-      "brand": "sephora",
-      "title": "Uygulamada Seçili Ürünlerde 12.000 TL ve Üzerine Özel Set Hediye | Sephora promosyon kodu",
-      "description": "Hediyenizi almak için kodu alışverişinizde kullanın. Hediye setler 150 adet stokla sınırlıdır.",
-      "code": null,
-      "requiresCode": true,
-      "expiresAt": "2026-12-31",
-      "lastSeenAt": "2026-12-22",
-      "sourceUrl": "https://www.picodi.com/tr/sephora"
     },
     {
       "id": "picodi-sephora-192016",
@@ -411,13 +411,13 @@
       "sourceUrl": "https://www.picodi.com/tr/pullandbear"
     },
     {
-      "id": "picodi-pullandbear-197915",
+      "id": "picodi-pullandbear-197966",
       "brand": "pullandbear",
       "title": "Karıştır ve Eşleştir ürünlerinde %10 indirim",
       "description": "Karıştır ve Eşleştir %10 indirim",
       "code": null,
       "requiresCode": false,
-      "expiresAt": "2026-12-22",
+      "expiresAt": "2026-12-23",
       "lastSeenAt": "2026-12-22",
       "sourceUrl": "https://www.picodi.com/tr/pullandbear"
     },
@@ -521,13 +521,13 @@
       "sourceUrl": "https://www.picodi.com/tr/stradivarius"
     },
     {
-      "id": "picodi-stradivarius-197914",
+      "id": "picodi-stradivarius-197965",
       "brand": "stradivarius",
       "title": "Stradivarius’ta indirimsiz yeni koleksiyon ürünlerinde 2599 TL’den itibaren ücretsiz kargo",
-      "description": "*2599 TL’den itibaren ücretsiz kargo sadece hiçbir indirimin uygulanmadığı yeni koleksiyon ürünlerinde geçerlidir. Yalnızca indirimsiz ürünlerde geçerlidir..",
+      "description": "*2599 TL’den itibaren ücretsiz kargo sadece hiçbir indirimin uygulanmadığı yeni koleksiyon ürünlerinde geçerlidir. Sadece indirimsiz yeni koleksiyon ürünlerinde geçerlidir..",
       "code": null,
       "requiresCode": false,
-      "expiresAt": "2026-12-22",
+      "expiresAt": "2026-12-23",
       "lastSeenAt": "2026-12-22",
       "sourceUrl": "https://www.picodi.com/tr/stradivarius"
     },
