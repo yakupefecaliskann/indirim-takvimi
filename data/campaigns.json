@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T13:06:08.281Z",
+  "generatedAt": "2026-12-24T22:25:44.955Z",
   "campaigns": [],
   "codes": [
     {
@@ -521,13 +521,13 @@
       "sourceUrl": "https://www.picodi.com/tr/stradivarius"
     },
     {
-      "id": "picodi-stradivarius-198016",
+      "id": "picodi-stradivarius-198049",
       "brand": "stradivarius",
-      "title": "2599 TL’den itibaren indirimsiz yeni koleksiyon ürünlerinde ücretsiz kargo",
-      "description": "*2599 TL’den itibaren ücretsiz kargo sadece hiçbir indirimin uygulanmadığı yeni koleksiyon ürünlerinde geçerlidir.",
+      "title": "Stradivarius’ta indirimsiz yeni koleksiyon ürünlerinde 2599 TL’den itibaren ücretsiz kargo",
+      "description": "*2599 TL’den itibaren ücretsiz kargo sadece hiçbir indirimin uygulanmadığı yeni koleksiyon ürünlerinde geçerlidir. Yalnızca indirimsiz ürünlerde geçerlidir..",
       "code": null,
       "requiresCode": false,
-      "expiresAt": "2026-12-24",
+      "expiresAt": "2026-12-26",
       "lastSeenAt": "2026-12-24",
       "sourceUrl": "https://www.picodi.com/tr/stradivarius"
     },
