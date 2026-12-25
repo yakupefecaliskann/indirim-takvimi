@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T04:17:15.245Z",
+  "generatedAt": "2026-12-25T12:57:02.977Z",
   "campaigns": [],
   "codes": [
     {
@@ -499,17 +499,6 @@
       "sourceUrl": "https://www.picodi.com/tr/stradivarius"
     },
     {
-      "id": "picodi-stradivarius-192797",
-      "brand": "stradivarius",
-      "title": "Stradivarius’ta ayakkabı alışverişinde %20’ye varan tasarruf!",
-      "description": "Stradivarius’ta ayakkabı alışverişlerinizde %20’ye varan tasarruf fırsatını yakalayın! Fırsatlar sınırlı stoklar ile geçerlidir.",
-      "code": null,
-      "requiresCode": false,
-      "expiresAt": "2027-01-31",
-      "lastSeenAt": "2026-12-25",
-      "sourceUrl": "https://www.picodi.com/tr/stradivarius"
-    },
-    {
       "id": "picodi-stradivarius-155813",
       "brand": "stradivarius",
       "title": "Stradivarius Mağazasında Özel Kampanya | Aralık",
@@ -528,6 +517,17 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": "2026-12-26",
+      "lastSeenAt": "2026-12-25",
+      "sourceUrl": "https://www.picodi.com/tr/stradivarius"
+    },
+    {
+      "id": "picodi-stradivarius-192797",
+      "brand": "stradivarius",
+      "title": "Stradivarius’ta ayakkabı alışverişinde %20’ye varan tasarruf!",
+      "description": "Stradivarius’ta ayakkabı alışverişlerinizde %20’ye varan tasarruf fırsatını yakalayın! Fırsatlar sınırlı stoklar ile geçerlidir.",
+      "code": null,
+      "requiresCode": false,
+      "expiresAt": "2027-01-31",
       "lastSeenAt": "2026-12-25",
       "sourceUrl": "https://www.picodi.com/tr/stradivarius"
     },
