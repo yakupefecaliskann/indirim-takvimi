@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T04:15:36.054Z",
+  "generatedAt": "2026-12-26T12:17:59.083Z",
   "campaigns": [],
   "codes": [
     {
@@ -26,10 +26,10 @@
       "sourceUrl": "https://www.picodi.com/tr/gratis"
     },
     {
-      "id": "picodi-gratis-197983",
+      "id": "picodi-gratis-197982",
       "brand": "gratis",
-      "title": "Gratis Erkek Parfümler",
-      "description": "131,50₺'den başlayan fiyatlarla!",
+      "title": "Gratis Kadın Parfümler",
+      "description": "121,50₺'den başlayan fiyatlarla!",
       "code": null,
       "requiresCode": false,
       "expiresAt": "2027-03-31",
@@ -37,10 +37,10 @@
       "sourceUrl": "https://www.picodi.com/tr/gratis"
     },
     {
-      "id": "picodi-gratis-197982",
+      "id": "picodi-gratis-197983",
       "brand": "gratis",
-      "title": "Gratis Kadın Parfümler",
-      "description": "121,50₺'den başlayan fiyatlarla!",
+      "title": "Gratis Erkek Parfümler",
+      "description": "131,50₺'den başlayan fiyatlarla!",
       "code": null,
       "requiresCode": false,
       "expiresAt": "2027-03-31",
@@ -510,13 +510,13 @@
       "sourceUrl": "https://www.picodi.com/tr/stradivarius"
     },
     {
-      "id": "picodi-stradivarius-198049",
+      "id": "picodi-stradivarius-198103",
       "brand": "stradivarius",
-      "title": "Stradivarius’ta indirimsiz yeni koleksiyon ürünlerinde 2599 TL’den itibaren ücretsiz kargo",
-      "description": "*2599 TL’den itibaren ücretsiz kargo sadece hiçbir indirimin uygulanmadığı yeni koleksiyon ürünlerinde geçerlidir. Yalnızca indirimsiz ürünlerde geçerlidir..",
+      "title": "2599 TL’den itibaren indirimsiz yeni koleksiyon ürünlerinde ücretsiz kargo",
+      "description": "*2599 TL’den itibaren ücretsiz kargo sadece hiçbir indirimin uygulanmadığı yeni koleksiyon ürünlerinde geçerlidir. Yalnızca indirimsiz yeni koleksiyon ürünlerinde geçerlidir..",
       "code": null,
       "requiresCode": false,
-      "expiresAt": "2026-12-26",
+      "expiresAt": "2026-12-28",
       "lastSeenAt": "2026-12-26",
       "sourceUrl": "https://www.picodi.com/tr/stradivarius"
     },
