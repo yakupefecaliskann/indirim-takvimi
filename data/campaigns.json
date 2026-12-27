@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T03:55:50.469Z",
+  "generatedAt": "2026-12-27T12:32:02.096Z",
   "campaigns": [],
   "codes": [
     {
@@ -411,13 +411,24 @@
       "sourceUrl": "https://www.picodi.com/tr/pullandbear"
     },
     {
-      "id": "picodi-pullandbear-198076",
+      "id": "picodi-pullandbear-198124",
       "brand": "pullandbear",
-      "title": "Karıştır ve Eşleştir ürünlerinde %10 indirim",
+      "title": "Pull and Bear’ta Karıştır ve Eşleştir ürünlerinde %10 indirim",
       "description": "Karıştır ve Eşleştir %10 indirim",
       "code": null,
       "requiresCode": false,
-      "expiresAt": "2026-12-27",
+      "expiresAt": "2026-12-29",
+      "lastSeenAt": "2026-12-27",
+      "sourceUrl": "https://www.picodi.com/tr/pullandbear"
+    },
+    {
+      "id": "picodi-pullandbear-172877",
+      "brand": "pullandbear",
+      "title": "Pull and Bear Uygulama İndirimi",
+      "description": "Pull and Bear uygulamasını hemen indir! Tüm avantajlara tek bir yerden ulaş",
+      "code": null,
+      "requiresCode": false,
+      "expiresAt": "2027-01-31",
       "lastSeenAt": "2026-12-27",
       "sourceUrl": "https://www.picodi.com/tr/pullandbear"
     },
@@ -437,17 +448,6 @@
       "brand": "pullandbear",
       "title": "Pull and Bear Ücretsiz Kargo Fırsatı",
       "description": "1999₺ ve üzerindeki indirimli ürünlerle 3999₺ ve üstündeki tüm alışverişlerde ücretsiz kargo fırsatını yakalayın! Hızla alışverişe başlayarak tasarruf edin ve büyük fırsatları kaçırmayın!",
-      "code": null,
-      "requiresCode": false,
-      "expiresAt": "2027-01-31",
-      "lastSeenAt": "2026-12-27",
-      "sourceUrl": "https://www.picodi.com/tr/pullandbear"
-    },
-    {
-      "id": "picodi-pullandbear-172877",
-      "brand": "pullandbear",
-      "title": "Pull and Bear Uygulama İndirimi",
-      "description": "Pull and Bear uygulamasını hemen indir! Tüm avantajlara tek bir yerden ulaş",
       "code": null,
       "requiresCode": false,
       "expiresAt": "2027-01-31",
