@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T01:26:03.850Z",
+  "generatedAt": "2026-12-29T14:25:42.859Z",
   "campaigns": [],
   "codes": [
     {
@@ -422,13 +422,13 @@
       "sourceUrl": "https://www.picodi.com/tr/pullandbear"
     },
     {
-      "id": "picodi-pullandbear-198124",
+      "id": "picodi-pullandbear-198177",
       "brand": "pullandbear",
-      "title": "Pull and Bear’ta Karıştır ve Eşleştir ürünlerinde %10 indirim",
+      "title": "Karıştır ve Eşleştir ürünlerinde %10 indirim",
       "description": "Karıştır ve Eşleştir %10 indirim",
       "code": null,
       "requiresCode": false,
-      "expiresAt": "2026-12-29",
+      "expiresAt": "2026-12-30",
       "lastSeenAt": "2026-12-29",
       "sourceUrl": "https://www.picodi.com/tr/pullandbear"
     },
