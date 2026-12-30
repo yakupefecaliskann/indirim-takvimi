@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T13:33:06.397Z",
+  "generatedAt": "2026-12-30T23:11:58.028Z",
   "campaigns": [
     {
       "id": "inditex-kis-2027",
@@ -428,17 +428,6 @@
       "sourceUrl": "https://www.picodi.com/tr/pullandbear"
     },
     {
-      "id": "picodi-pullandbear-198207",
-      "brand": "pullandbear",
-      "title": "Karıştır ve Eşleştir ürünlerinde %10 indirim",
-      "description": "Karıştır ve Eşleştir %10 indirim",
-      "code": null,
-      "requiresCode": false,
-      "expiresAt": "2026-12-31",
-      "lastSeenAt": "2026-12-30",
-      "sourceUrl": "https://www.picodi.com/tr/pullandbear"
-    },
-    {
       "id": "picodi-pullandbear-172877",
       "brand": "pullandbear",
       "title": "Pull and Bear Uygulama İndirimi",
@@ -446,6 +435,17 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": "2027-01-31",
+      "lastSeenAt": "2026-12-30",
+      "sourceUrl": "https://www.picodi.com/tr/pullandbear"
+    },
+    {
+      "id": "picodi-pullandbear-198207",
+      "brand": "pullandbear",
+      "title": "Karıştır ve Eşleştir ürünlerinde %10 indirim",
+      "description": "Karıştır ve Eşleştir %10 indirim",
+      "code": null,
+      "requiresCode": false,
+      "expiresAt": "2026-12-31",
       "lastSeenAt": "2026-12-30",
       "sourceUrl": "https://www.picodi.com/tr/pullandbear"
     },
@@ -527,17 +527,6 @@
       "sourceUrl": "https://www.picodi.com/tr/stradivarius"
     },
     {
-      "id": "picodi-stradivarius-192797",
-      "brand": "stradivarius",
-      "title": "Stradivarius’ta ayakkabı alışverişinde %20’ye varan tasarruf!",
-      "description": "Stradivarius’ta ayakkabı alışverişlerinizde %20’ye varan tasarruf fırsatını yakalayın! Fırsatlar sınırlı stoklar ile geçerlidir.",
-      "code": null,
-      "requiresCode": false,
-      "expiresAt": "2027-01-31",
-      "lastSeenAt": "2026-12-30",
-      "sourceUrl": "https://www.picodi.com/tr/stradivarius"
-    },
-    {
       "id": "picodi-stradivarius-198206",
       "brand": "stradivarius",
       "title": "2599 TL’den itibaren indirimsiz yeni koleksiyon ürünlerinde ücretsiz kargo",
@@ -545,6 +534,17 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": "2026-12-31",
+      "lastSeenAt": "2026-12-30",
+      "sourceUrl": "https://www.picodi.com/tr/stradivarius"
+    },
+    {
+      "id": "picodi-stradivarius-192797",
+      "brand": "stradivarius",
+      "title": "Stradivarius’ta ayakkabı alışverişinde %20’ye varan tasarruf!",
+      "description": "Stradivarius’ta ayakkabı alışverişlerinizde %20’ye varan tasarruf fırsatını yakalayın! Fırsatlar sınırlı stoklar ile geçerlidir.",
+      "code": null,
+      "requiresCode": false,
+      "expiresAt": "2027-01-31",
       "lastSeenAt": "2026-12-30",
       "sourceUrl": "https://www.picodi.com/tr/stradivarius"
     },
