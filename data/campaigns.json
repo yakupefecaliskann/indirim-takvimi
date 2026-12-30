@@ -1,7 +1,24 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T04:40:08.022Z",
-  "campaigns": [],
+  "generatedAt": "2026-12-30T13:33:06.397Z",
+  "campaigns": [
+    {
+      "id": "inditex-kis-2027",
+      "brands": [
+        "zara",
+        "bershka",
+        "pullandbear",
+        "stradivarius",
+        "oysho"
+      ],
+      "title": "Inditex Kış Sezon Sonu İndirimi",
+      "startsAt": "2027-01-27",
+      "confidence": "announced",
+      "source": "news",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMmFMU09SeTNiU3FsT3VsSmpvbEx3TF9DbV9ZdFo2NGdXUU5fUjd0VVZURE10Q3N3ejhYR0xOUnFJVEV0R09VaXBoMHJIZG53RFVzYmdGRUZsUmgtSUJ2Z0JuODl6QURYODFzVUhhN2l0dlZhU1RNdkFwcEpJcnpnZ0NFX2FFZVpuUnFFUEdxZWUxOWY0UWtySFdPQ3l1dVp3U2t5QktEY3N4UQ?oc=5",
+      "lastSeenAt": "2026-12-30"
+    }
+  ],
   "codes": [
     {
       "id": "picodi-gratis-197985",
@@ -411,6 +428,17 @@
       "sourceUrl": "https://www.picodi.com/tr/pullandbear"
     },
     {
+      "id": "picodi-pullandbear-198207",
+      "brand": "pullandbear",
+      "title": "Karıştır ve Eşleştir ürünlerinde %10 indirim",
+      "description": "Karıştır ve Eşleştir %10 indirim",
+      "code": null,
+      "requiresCode": false,
+      "expiresAt": "2026-12-31",
+      "lastSeenAt": "2026-12-30",
+      "sourceUrl": "https://www.picodi.com/tr/pullandbear"
+    },
+    {
       "id": "picodi-pullandbear-172877",
       "brand": "pullandbear",
       "title": "Pull and Bear Uygulama İndirimi",
@@ -418,17 +446,6 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": "2027-01-31",
-      "lastSeenAt": "2026-12-30",
-      "sourceUrl": "https://www.picodi.com/tr/pullandbear"
-    },
-    {
-      "id": "picodi-pullandbear-198177",
-      "brand": "pullandbear",
-      "title": "Karıştır ve Eşleştir ürünlerinde %10 indirim",
-      "description": "Karıştır ve Eşleştir %10 indirim",
-      "code": null,
-      "requiresCode": false,
-      "expiresAt": "2026-12-30",
       "lastSeenAt": "2026-12-30",
       "sourceUrl": "https://www.picodi.com/tr/pullandbear"
     },
@@ -510,17 +527,6 @@
       "sourceUrl": "https://www.picodi.com/tr/stradivarius"
     },
     {
-      "id": "picodi-stradivarius-198158",
-      "brand": "stradivarius",
-      "title": "2599 TL’den itibaren indirimsiz yeni koleksiyon ürünlerinde ücretsiz kargo",
-      "description": "*2599 TL’den itibaren ücretsiz kargo sadece hiçbir indirimin uygulanmadığı yeni koleksiyon ürünlerinde geçerlidir.",
-      "code": null,
-      "requiresCode": false,
-      "expiresAt": "2026-12-30",
-      "lastSeenAt": "2026-12-30",
-      "sourceUrl": "https://www.picodi.com/tr/stradivarius"
-    },
-    {
       "id": "picodi-stradivarius-192797",
       "brand": "stradivarius",
       "title": "Stradivarius’ta ayakkabı alışverişinde %20’ye varan tasarruf!",
@@ -528,6 +534,17 @@
       "code": null,
       "requiresCode": false,
       "expiresAt": "2027-01-31",
+      "lastSeenAt": "2026-12-30",
+      "sourceUrl": "https://www.picodi.com/tr/stradivarius"
+    },
+    {
+      "id": "picodi-stradivarius-198206",
+      "brand": "stradivarius",
+      "title": "2599 TL’den itibaren indirimsiz yeni koleksiyon ürünlerinde ücretsiz kargo",
+      "description": "*2599 TL’den itibaren ücretsiz kargo sadece hiçbir indirimin uygulanmadığı yeni koleksiyon ürünlerinde geçerlidir.",
+      "code": null,
+      "requiresCode": false,
+      "expiresAt": "2026-12-31",
       "lastSeenAt": "2026-12-30",
       "sourceUrl": "https://www.picodi.com/tr/stradivarius"
     },
