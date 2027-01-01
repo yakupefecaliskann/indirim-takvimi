@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T05:00:03.046Z",
+  "generatedAt": "2027-01-01T14:22:54.376Z",
   "campaigns": [
     {
       "id": "inditex-kis-2027",
@@ -15,7 +15,7 @@
       "startsAt": "2027-01-27",
       "confidence": "announced",
       "source": "news",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTVgzTWNQdm9fTkpTczVod0lSXzRhc085Z2Z1VGg0ajluOXdMWFZZcGdCZDNRbjlONUUtQjVlYzhBdU1vcTZoVWlTTTZsWW5FVmlHaEJLS3RxejdFRGVrYTZPUEVoYlo1TXEwSnpkTGJlejdrTlJnSDN2UXV5R0hjdjlGcWNSUQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMmFMU09SeTNiU3FsT3VsSmpvbEx3TF9DbV9ZdFo2NGdXUU5fUjd0VVZURE10Q3N3ejhYR0xOUnFJVEV0R09VaXBoMHJIZG53RFVzYmdGRUZsUmgtSUJ2Z0JuODl6QURYODFzVUhhN2l0dlZhU1RNdkFwcEpJcnpnZ0NFX2FFZVpuUnFFUEdxZWUxOWY0UWtySFdPQ3l1dVp3U2t5QktEY3N4UQ?oc=5",
       "lastSeenAt": "2027-01-01"
     }
   ],
