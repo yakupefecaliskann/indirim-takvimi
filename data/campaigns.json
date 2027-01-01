@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T14:22:54.376Z",
+  "generatedAt": "2027-01-01T23:09:43.878Z",
   "campaigns": [
     {
       "id": "inditex-kis-2027",
@@ -15,7 +15,7 @@
       "startsAt": "2027-01-27",
       "confidence": "announced",
       "source": "news",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMmFMU09SeTNiU3FsT3VsSmpvbEx3TF9DbV9ZdFo2NGdXUU5fUjd0VVZURE10Q3N3ejhYR0xOUnFJVEV0R09VaXBoMHJIZG53RFVzYmdGRUZsUmgtSUJ2Z0JuODl6QURYODFzVUhhN2l0dlZhU1RNdkFwcEpJcnpnZ0NFX2FFZVpuUnFFUEdxZWUxOWY0UWtySFdPQ3l1dVp3U2t5QktEY3N4UQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTVgzTWNQdm9fTkpTczVod0lSXzRhc085Z2Z1VGg0ajluOXdMWFZZcGdCZDNRbjlONUUtQjVlYzhBdU1vcTZoVWlTTTZsWW5FVmlHaEJLS3RxejdFRGVrYTZPUEVoYlo1TXEwSnpkTGJlejdrTlJnSDN2UXV5R0hjdjlGcWNSUQ?oc=5",
       "lastSeenAt": "2027-01-01"
     }
   ],
@@ -428,10 +428,10 @@
       "sourceUrl": "https://www.picodi.com/tr/pullandbear"
     },
     {
-      "id": "picodi-pullandbear-172877",
+      "id": "picodi-pullandbear-187813",
       "brand": "pullandbear",
-      "title": "Pull and Bear Uygulama İndirimi",
-      "description": "Pull and Bear uygulamasını hemen indir! Tüm avantajlara tek bir yerden ulaş",
+      "title": "10% Pull and Bear İndirim Kampanyası",
+      "description": "Pull and Bear kadın ürünlerinde 2 üründe %5, 3 üründe %10 indirim ile kombinini oluştur!",
       "code": null,
       "requiresCode": false,
       "expiresAt": "2027-01-31",
@@ -450,10 +450,10 @@
       "sourceUrl": "https://www.picodi.com/tr/pullandbear"
     },
     {
-      "id": "picodi-pullandbear-187813",
+      "id": "picodi-pullandbear-183116",
       "brand": "pullandbear",
-      "title": "10% Pull and Bear İndirim Kampanyası",
-      "description": "Pull and Bear kadın ürünlerinde 2 üründe %5, 3 üründe %10 indirim ile kombinini oluştur!",
+      "title": "Pull and Bear Ücretsiz Kargo Fırsatı",
+      "description": "1999₺ ve üzerindeki indirimli ürünlerle 3999₺ ve üstündeki tüm alışverişlerde ücretsiz kargo fırsatını yakalayın! Hızla alışverişe başlayarak tasarruf edin ve büyük fırsatları kaçırmayın!",
       "code": null,
       "requiresCode": false,
       "expiresAt": "2027-01-31",
@@ -461,10 +461,10 @@
       "sourceUrl": "https://www.picodi.com/tr/pullandbear"
     },
     {
-      "id": "picodi-pullandbear-183116",
+      "id": "picodi-pullandbear-172877",
       "brand": "pullandbear",
-      "title": "Pull and Bear Ücretsiz Kargo Fırsatı",
-      "description": "1999₺ ve üzerindeki indirimli ürünlerle 3999₺ ve üstündeki tüm alışverişlerde ücretsiz kargo fırsatını yakalayın! Hızla alışverişe başlayarak tasarruf edin ve büyük fırsatları kaçırmayın!",
+      "title": "Pull and Bear Uygulama İndirimi",
+      "description": "Pull and Bear uygulamasını hemen indir! Tüm avantajlara tek bir yerden ulaş",
       "code": null,
       "requiresCode": false,
       "expiresAt": "2027-01-31",
