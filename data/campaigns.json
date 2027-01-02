@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-02T04:34:08.420Z",
+  "generatedAt": "2027-01-02T12:55:01.418Z",
   "campaigns": [
     {
       "id": "inditex-kis-2027",
@@ -15,7 +15,7 @@
       "startsAt": "2027-01-27",
       "confidence": "announced",
       "source": "news",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTVgzTWNQdm9fTkpTczVod0lSXzRhc085Z2Z1VGg0ajluOXdMWFZZcGdCZDNRbjlONUUtQjVlYzhBdU1vcTZoVWlTTTZsWW5FVmlHaEJLS3RxejdFRGVrYTZPUEVoYlo1TXEwSnpkTGJlejdrTlJnSDN2UXV5R0hjdjlGcWNSUQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMmFMU09SeTNiU3FsT3VsSmpvbEx3TF9DbV9ZdFo2NGdXUU5fUjd0VVZURE10Q3N3ejhYR0xOUnFJVEV0R09VaXBoMHJIZG53RFVzYmdGRUZsUmgtSUJ2Z0JuODl6QURYODFzVUhhN2l0dlZhU1RNdkFwcEpJcnpnZ0NFX2FFZVpuUnFFUEdxZWUxOWY0UWtySFdPQ3l1dVp3U2t5QktEY3N4UQ?oc=5",
       "lastSeenAt": "2027-01-02"
     }
   ],
@@ -439,13 +439,13 @@
       "sourceUrl": "https://www.picodi.com/tr/pullandbear"
     },
     {
-      "id": "picodi-pullandbear-198257",
+      "id": "picodi-pullandbear-198328",
       "brand": "pullandbear",
       "title": "Karıştır ve Eşleştir seçimlerinde %10 indirim",
       "description": "Karıştır ve Eşleştir %10 indirim",
       "code": null,
       "requiresCode": false,
-      "expiresAt": "2027-01-02",
+      "expiresAt": "2027-01-03",
       "lastSeenAt": "2027-01-02",
       "sourceUrl": "https://www.picodi.com/tr/pullandbear"
     },
@@ -518,7 +518,7 @@
     {
       "id": "picodi-stradivarius-155813",
       "brand": "stradivarius",
-      "title": "Stradivarius Mağazasında Özel Kampanya | Aralık",
+      "title": "Stradivarius Mağazasında Özel Kampanya | Ocak",
       "description": "Kasada Stradivarius indirim kodu kullanmadan tasarrufun tadını çıkar!",
       "code": null,
       "requiresCode": false,
@@ -527,13 +527,13 @@
       "sourceUrl": "https://www.picodi.com/tr/stradivarius"
     },
     {
-      "id": "picodi-stradivarius-198256",
+      "id": "picodi-stradivarius-198327",
       "brand": "stradivarius",
       "title": "İndirimsiz yeni koleksiyon ürünlerinde 2599 TL’den itibaren ücretsiz kargo",
-      "description": "*2599 TL’den itibaren ücretsiz kargo sadece hiçbir indirimin uygulanmadığı yeni koleksiyon ürünlerinde geçerlidir.",
+      "description": "*2599 TL’den itibaren ücretsiz kargo sadece hiçbir indirimin uygulanmadığı yeni koleksiyon ürünlerinde geçerlidir. Yalnızca indirimsiz yeni koleksiyon ürünlerinde geçerlidir..",
       "code": null,
       "requiresCode": false,
-      "expiresAt": "2027-01-02",
+      "expiresAt": "2027-01-03",
       "lastSeenAt": "2027-01-02",
       "sourceUrl": "https://www.picodi.com/tr/stradivarius"
     },
